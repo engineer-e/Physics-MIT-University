@@ -29,7 +29,7 @@ Phase 2: Electricity and Magnetism
 
 Phase 3: Vibrations, Waves and Optics
 
-8. &#x2B1C; [8.03.x Vibrations and Waves]()
+8. &#x2B1C; [8.03.x Vibrations and Waves](https://engineer-e.github.io/Physics-MIT-University/8.03.x%20Vibrations%20and%20Waves/outline.html)
 9. &#x2B1C; 2.71 Optics
 
 Phase 4: Thermodynamics and Statistical Mechanics
