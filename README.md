@@ -23,13 +23,13 @@ Phase 1: Classical Mechanics
 
 Phase 2: Electricity and Magnetism
 
-5. &#x2B1C; [8.02.1x Electricity and Magnetism – Electrostatics](https://engineer-e.github.io/Physics-MIT-University/8.02.1x%20Electricity%20and%20Magnetism%20-%20Electrostatics/outline.md)
-6. &#x2B1C; [8.02.2x Electricity and Magnetism – Magnetic Fields and Forces](https://engineer-e.github.io/Physics-MIT-University/8.02.2x%20Electricity%20and%20Magnetism%20-%20Magnetic%20Fields%20and%20Forces/outline.md)
-7. &#x2B1C; [8.02.3x Electricity and Magnetism – Maxwell's Equations](https://engineer-e.github.io/Physics-MIT-University/8.02.3x%20Electricity%20and%20Magnetism%20-%20Maxwell's%20Equations/outline.md)
+5. &#x2B1C; [8.02.1x Electricity and Magnetism – Electrostatics](https://engineer-e.github.io/Physics-MIT-University/8.02.1x%20Electricity%20and%20Magnetism%20-%20Electrostatics/outline.html)
+6. &#x2B1C; [8.02.2x Electricity and Magnetism – Magnetic Fields and Forces](https://engineer-e.github.io/Physics-MIT-University/8.02.2x%20Electricity%20and%20Magnetism%20-%20Magnetic%20Fields%20and%20Forces/outline.html)
+7. &#x2B1C; [8.02.3x Electricity and Magnetism – Maxwell's Equations](https://engineer-e.github.io/Physics-MIT-University/8.02.3x%20Electricity%20and%20Magnetism%20-%20Maxwell's%20Equations/outline.html)
 
 Phase 3: Vibrations, Waves and Optics
 
-8. &#x2B1C; 8.03.x Vibrations and Waves
+8. &#x2B1C; [8.03.x Vibrations and Waves]()
 9. &#x2B1C; 2.71 Optics
 
 Phase 4: Thermodynamics and Statistical Mechanics
