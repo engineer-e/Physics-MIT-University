@@ -36,7 +36,7 @@ Phase 4: Thermodynamics and Statistical Mechanics
 
 10. &#x2B1C; [5.60 – Thermodynamics & Kinetics](https://engineer-e.github.io/Physics-MIT-University/5.60%20-%20Thermodynamics%20%26%20Kinetics/outline.html)
 11. &#x2B1C; [3.020 – Thermodynamics of Materials](https://engineer-e.github.io/Physics-MIT-University/3.020%20-%20Thermodynamics%20of%20Materials/outline.html)
-12. &#x2B1C; [2.43 – Advanced Thermodynamics](https://engineer-e.github.io/Physics-MIT-University/2.43%20-%20Advanced%20Thermodynamics/outline.md)
+12. &#x2B1C; [2.43 – Advanced Thermodynamics](https://engineer-e.github.io/Physics-MIT-University/2.43%20-%20Advanced%20Thermodynamics/outline.html)
 13. &#x2B1C; 8.333 – Statistical Mechanics I: Statistical Mechanics of Particles
 14. &#x2B1C; 8.334 – Statistical Mechanics II: Statistical Physics of Fields
 
