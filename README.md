@@ -37,18 +37,18 @@ Phase 4: Thermodynamics and Statistical Mechanics
 10. &#x2B1C; [5.60 – Thermodynamics & Kinetics](https://engineer-e.github.io/Physics-MIT-University/5.60%20-%20Thermodynamics%20%26%20Kinetics/outline.html)
 11. &#x2B1C; [3.020 – Thermodynamics of Materials](https://engineer-e.github.io/Physics-MIT-University/3.020%20-%20Thermodynamics%20of%20Materials/outline.html)
 12. &#x2B1C; [2.43 – Advanced Thermodynamics](https://engineer-e.github.io/Physics-MIT-University/2.43%20-%20Advanced%20Thermodynamics/outline.html)
-13. &#x2B1C; 8.333 – Statistical Mechanics I: Statistical Mechanics of Particles
-14. &#x2B1C; 8.334 – Statistical Mechanics II: Statistical Physics of Fields
+13. &#x2B1C; [8.333 – Statistical Mechanics I: Statistical Mechanics of Particles](https://engineer-e.github.io/Physics-MIT-University/8.333%20Statistical%20Mechanics%20I%20-%20Statistical%20Mechanics%20of%20Particles/outline.html)
+14. &#x2B1C; [8.334 – Statistical Mechanics II: Statistical Physics of Fields](https://engineer-e.github.io/Physics-MIT-University/8.334%20-%20Statistical%20Mechanics%20II%20-%20Statistical%20Physics%20of%20Fields/outline.html)
 
 Phase 5: Materials Science and Solid-State Physics
 
-15. &#x2B1C; 3.012S.1x – Structure of Material, Part 1: Fundamentals of Material Structure
-16. &#x2B1C; 3.012S.2x – Structure of Material, Part 2: The Crystalline State
-17. &#x2B1C; 3.012S.3x – Structure of Material, Part 3: Liquid Crystals, Defects, and Diffusion
-18. &#x2B1C; 3.60 – Symmetry, Structure, and Tensor Properties of Materials
-19. &#x2B1C; 3.15.1x – Electronic Materials and Devices
-20. &#x2B1C; 3.15.2x – Optical Materials and Devices
-21. &#x2B1C; 3.15.3x – Magnetic Materials and Devices
+15. &#x2B1C; [3.012S.1x – Structure of Material, Part 1: Fundamentals of Material Structure](https://engineer-e.github.io/Physics-MIT-University/3.012S.1x%20Structure%20of%20Material%2C%20Part%201%20-%20Fundamentals%20of%20Material%20Structure/outline.html)
+16. &#x2B1C; [3.012S.2x – Structure of Material, Part 2: The Crystalline State](https://engineer-e.github.io/Physics-MIT-University/3.012S.2x%20Structure%20of%20Material%2C%20Part%202%20-%20The%20Crystalline%20State/outline.html)
+17. &#x2B1C; [3.012S.3x – Structure of Material, Part 3: Liquid Crystals, Defects, and Diffusion](https://engineer-e.github.io/Physics-MIT-University/3.012S.3x%20Structure%20of%20Material%2C%20Part%203%20-%20Liquid%20Crystals%2C%20Defects%2C%20and%20Diffusion/outline.html)
+18. &#x2B1C; [3.60 – Symmetry, Structure, and Tensor Properties of Materials](https://engineer-e.github.io/Physics-MIT-University/3.60%20Symmetry%2C%20Structure%20and%20Tensor%20Properties%20of%20Materials/outline.html)
+19. &#x2B1C; [3.15.1x – Electronic Materials and Devices](https://engineer-e.github.io/Physics-MIT-University/3.15.1x%20Electronic%20Materials%20and%20Devices/outline.html)
+20. &#x2B1C; [3.15.2x – Optical Materials and Devices](https://engineer-e.github.io/Physics-MIT-University/3.15.2x%20Optical%20Materials%20and%20Devices/outline.html)
+21. &#x2B1C; [3.15.3x – Magnetic Materials and Devices](https://engineer-e.github.io/Physics-MIT-University/3.15.3x%20Magnetic%20Materials%20and%20Devices/outline.html)
 
 Phase 6: Quantum Mechanics
 
