@@ -30,13 +30,13 @@ Phase 2: Electricity and Magnetism
 Phase 3: Vibrations, Waves and Optics
 
 8. &#x2B1C; [8.03.x Vibrations and Waves](https://engineer-e.github.io/Physics-MIT-University/8.03.x%20Vibrations%20and%20Waves/outline.html)
-9. &#x2B1C; [2.71 Optics](https://engineer-e.github.io/Physics-MIT-University/2.71%20Optics/outline.md)
+9. &#x2B1C; [2.71 Optics](https://engineer-e.github.io/Physics-MIT-University/2.71%20Optics/outline.html)
 
 Phase 4: Thermodynamics and Statistical Mechanics
 
-10. &#x2B1C; 5.60 – Thermodynamics & Kinetics
-11. &#x2B1C; 3.020 – Thermodynamics of Materials
-12. &#x2B1C; 2.43 – Advanced Thermodynamics
+10. &#x2B1C; [5.60 – Thermodynamics & Kinetics](https://engineer-e.github.io/Physics-MIT-University/5.60%20-%20Thermodynamics%20%26%20Kinetics/outline.html)
+11. &#x2B1C; [3.020 – Thermodynamics of Materials](https://engineer-e.github.io/Physics-MIT-University/3.020%20-%20Thermodynamics%20of%20Materials/outline.html)
+12. &#x2B1C; [2.43 – Advanced Thermodynamics](https://engineer-e.github.io/Physics-MIT-University/2.43%20-%20Advanced%20Thermodynamics/outline.md)
 13. &#x2B1C; 8.333 – Statistical Mechanics I: Statistical Mechanics of Particles
 14. &#x2B1C; 8.334 – Statistical Mechanics II: Statistical Physics of Fields
 
