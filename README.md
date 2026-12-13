@@ -52,25 +52,24 @@ Phase 5: Materials Science and Solid-State Physics
 
 Phase 6: Quantum Mechanics
 
-22. &#x2B1C; Quantum Mechanics – Mathematical and Conceptual Foundations
-23. &#x2B1C; Quantum Physics I – 8.04 – Spring 2013 – Undergraduate
-24. &#x2B1C; Quantum Physics I – 8.04 – Spring 2016 – Undergraduate
-25. &#x2B1C; Quantum Physics II – 8.05 – Fall 2013 – Undergraduate
-26. &#x2B1C; Quantum Physics III – 8.06 – Spring 2018 – Undergraduate
+22. &#x2B1C; Quantum Physics I – 8.04 – Spring 2013 – Undergraduate
+23. &#x2B1C; Quantum Physics I – 8.04 – Spring 2016 – Undergraduate
+24. &#x2B1C; Quantum Physics II – 8.05 – Fall 2013 – Undergraduate
+25. &#x2B1C; Quantum Physics III – 8.06 – Spring 2018 – Undergraduate
 
 Phase 7: Atomic and Optical Physics
 
-27. &#x2B1C; 8.421 – Atomic and Optical Physics I
-28. &#x2B1C; 8.422 – Atomic and Optical Physics II
+26. &#x2B1C; 8.421 – Atomic and Optical Physics I
+27. &#x2B1C; 8.422 – Atomic and Optical Physics II
 
 Phase 8: Quantum Information Science
 
-29. &#x2B1C; 8.370.1x – Quantum Information Science I – Part 1
-30. &#x2B1C; 8.370.2x – Quantum Information Science I – Part 2
-31. &#x2B1C; 8.370.3x – Quantum Information Science I – Part 3
-32. &#x2B1C; 8.370.1x – Quantum Information Science II – Part 1
-33. &#x2B1C; 8.370.2x – Quantum Information Science II – Part 2
-34. &#x2B1C; 8.370.3x – Quantum Information Science II – Part 3
+28. &#x2B1C; 8.370.1x – Quantum Information Science I – Part 1
+29. &#x2B1C; 8.370.2x – Quantum Information Science I – Part 2
+30. &#x2B1C; 8.370.3x – Quantum Information Science I – Part 3
+31. &#x2B1C; 8.370.1x – Quantum Information Science II – Part 1
+32. &#x2B1C; 8.370.2x – Quantum Information Science II – Part 2
+33. &#x2B1C; 8.370.3x – Quantum Information Science II – Part 3
 
 Overall learning progression
 
