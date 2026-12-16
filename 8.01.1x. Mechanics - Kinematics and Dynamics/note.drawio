@@ -1,0 +1,1614 @@
+<mxfile host="65bd71144e">
+    <diagram id="g_JWy9Dtir2NjtS_0LQA" name="TOC1">
+        <mxGraphModel dx="2736" dy="1305" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-3" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-1" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-2" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <UserObject label="Prerequisite Math &amp;amp; Survey" link="data:page/id,hWKBd_5x-2T6hmtqjhEL" tags="header" id="Mupg5C9NtnT1PWmmJgb9-1">
+                    <mxCell parent="1" style="whiteSpace=wrap;html=1;" vertex="1">
+                        <mxGeometry height="60" width="120" x="70" y="200" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-5" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-2" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-4" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-7" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-4" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-6" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-9" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-6" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-8" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-15" edge="1" parent="1" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-14" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="360" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-17" edge="1" parent="1" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-16" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="450" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-19" edge="1" parent="1" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-18" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="540" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-21" edge="1" parent="1" style="edgeStyle=none;html=1;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-20" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="130" y="620" as="sourcePoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="week1" id="Mupg5C9NtnT1PWmmJgb9-49">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="220" y="310" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-50" parent="Mupg5C9NtnT1PWmmJgb9-49" style="whiteSpace=wrap;html=1;" value="Kinematics vs. Dynamics" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-51" parent="Mupg5C9NtnT1PWmmJgb9-49" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="W01intro" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="header" link="data:action/json,{&quot;actions&quot;:[{&quot;toggle&quot;:{&quot;tags&quot;:[&quot;week1&quot;]}}]}" id="Mupg5C9NtnT1PWmmJgb9-56">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="220" y="190" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-2" parent="Mupg5C9NtnT1PWmmJgb9-56" style="whiteSpace=wrap;html=1;" value="Kinematics" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-52" parent="Mupg5C9NtnT1PWmmJgb9-56" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Week 1" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="header" link="data:action/json,{&quot;actions&quot;:[{&quot;toggle&quot;:{&quot;tags&quot;:[&quot;week2&quot;]}}]}" id="Mupg5C9NtnT1PWmmJgb9-57">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="190" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-4" parent="Mupg5C9NtnT1PWmmJgb9-57" style="whiteSpace=wrap;html=1;" value="Newton&#39;s Laws" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-53" parent="Mupg5C9NtnT1PWmmJgb9-57" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Week 2" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="header" link="data:action/json,{&quot;actions&quot;:[{&quot;toggle&quot;:{&quot;tags&quot;:[&quot;week3&quot;]}}]}" id="Mupg5C9NtnT1PWmmJgb9-58">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="200" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-6" parent="Mupg5C9NtnT1PWmmJgb9-58" style="whiteSpace=wrap;html=1;" value="Circular Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-54" parent="Mupg5C9NtnT1PWmmJgb9-58" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Week 3" vertex="1">
+                    <mxGeometry height="20" width="50" y="-10" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="header" link="data:action/json,{&quot;actions&quot;:[{&quot;toggle&quot;:{&quot;tags&quot;:[&quot;week4&quot;]}}]}" id="Mupg5C9NtnT1PWmmJgb9-59">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="200" x="730" y="190" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-141" connectable="0" parent="Mupg5C9NtnT1PWmmJgb9-59" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="200" x="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-8" parent="Mupg5C9NtnT1PWmmJgb9-141" style="whiteSpace=wrap;html=1;" value="Drag Forces, Constraints and Continuous Systems" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-55" parent="Mupg5C9NtnT1PWmmJgb9-141" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Week 4" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,5Ck_VZh1bLOPYxpir3zT" tags="week1" id="Mupg5C9NtnT1PWmmJgb9-60">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="220" y="410" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-61" parent="Mupg5C9NtnT1PWmmJgb9-60" style="whiteSpace=wrap;html=1;" value="1D Kinematics&lt;div&gt;Position and Velocity&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-62" parent="Mupg5C9NtnT1PWmmJgb9-60" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Lesson 1" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-65" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-2" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-50" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="300" y="280" as="sourcePoint"/>
+                        <mxPoint x="440" y="410" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-66" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-50" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-61" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="300" y="430" as="sourcePoint"/>
+                        <mxPoint x="300" y="510" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" link="data:page/id,QyL5Exvm2XoNxQj8qQv9" tags="week1" id="Mupg5C9NtnT1PWmmJgb9-67">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="220" y="510" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-68" parent="Mupg5C9NtnT1PWmmJgb9-67" style="whiteSpace=wrap;html=1;" value="1D Kinematics&lt;div&gt;Acceleration&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-69" parent="Mupg5C9NtnT1PWmmJgb9-67" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Lesson 2" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,p7QwxqbuMCxpHphesT2j" tags="week1" id="Mupg5C9NtnT1PWmmJgb9-70">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="220" y="610" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-71" parent="Mupg5C9NtnT1PWmmJgb9-70" style="whiteSpace=wrap;html=1;" value="2D Kinematics&lt;div&gt;Position, Velocity and Acceleration&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-72" parent="Mupg5C9NtnT1PWmmJgb9-70" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Lesson 3" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-73" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-61" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-68" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="400" y="500" as="sourcePoint"/>
+                        <mxPoint x="480" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-74" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-68" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-71" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="430" y="630" as="sourcePoint"/>
+                        <mxPoint x="510" y="630" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" link="data:page/id,W1W4j7wY0mVd1FLGHDKB" tags="week1" id="Mupg5C9NtnT1PWmmJgb9-80">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="220" y="720" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-81" parent="Mupg5C9NtnT1PWmmJgb9-80" style="whiteSpace=wrap;html=1;" value="Problem Solving" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-82" parent="Mupg5C9NtnT1PWmmJgb9-80" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Practice 1" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-83" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-71" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-81" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="300" y="730" as="sourcePoint"/>
+                        <mxPoint x="300" y="770" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-85">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="310" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-86" parent="Mupg5C9NtnT1PWmmJgb9-85" style="whiteSpace=wrap;html=1;" value="Introduction to Newton&#39;s Laws and Forces" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-87" parent="Mupg5C9NtnT1PWmmJgb9-85" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="W02intro" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,-imB0xj5E3TtQy0umbdp" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-88">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="410" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-89" parent="Mupg5C9NtnT1PWmmJgb9-88" style="whiteSpace=wrap;html=1;" value="Newton&#39;s Laws of Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-90" parent="Mupg5C9NtnT1PWmmJgb9-88" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Lesson 4" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,4yPW-Tn6KfWgPKArJ3Ud" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-91">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="510" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-92" parent="Mupg5C9NtnT1PWmmJgb9-91" style="whiteSpace=wrap;html=1;" value="Gravity" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-93" parent="Mupg5C9NtnT1PWmmJgb9-91" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Lesson 5" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,5JnRwtfRQkZRr6A-nG-b" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-94">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="610" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-95" parent="Mupg5C9NtnT1PWmmJgb9-94" style="whiteSpace=wrap;html=1;" value="Contact Forces" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-96" parent="Mupg5C9NtnT1PWmmJgb9-94" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Lesson 6" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,4y-Vn2DE5spiz4AV0QL7" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-97">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="720" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-98" parent="Mupg5C9NtnT1PWmmJgb9-97" style="whiteSpace=wrap;html=1;" value="Tension and Springs" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-99" parent="Mupg5C9NtnT1PWmmJgb9-97" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Lesson 7" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,w_iT5MMSWuWs2TOZNswB" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-100">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="820" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-101" parent="Mupg5C9NtnT1PWmmJgb9-100" style="whiteSpace=wrap;html=1;" value="Friction" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-102" parent="Mupg5C9NtnT1PWmmJgb9-100" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Deep Dive" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,5E5RhQGyTpkHWMgblaEL" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-103">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="920" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-104" parent="Mupg5C9NtnT1PWmmJgb9-103" style="whiteSpace=wrap;html=1;" value="Newton&#39;s Laws" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-105" parent="Mupg5C9NtnT1PWmmJgb9-103" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Skill Challenge" vertex="1">
+                    <mxGeometry height="20" width="90" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,kumNw3LuKOtaUWSNCJzT" tags="week2" id="Mupg5C9NtnT1PWmmJgb9-106">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="390" y="1010" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-107" parent="Mupg5C9NtnT1PWmmJgb9-106" style="whiteSpace=wrap;html=1;" value="Problem Solving" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-108" parent="Mupg5C9NtnT1PWmmJgb9-106" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Practice 2" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-109" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-4" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-86" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="590" y="510" as="sourcePoint"/>
+                        <mxPoint x="670" y="510" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-110" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-89" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="470" y="380" as="sourcePoint"/>
+                        <mxPoint x="470" y="420" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-111" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-89" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-92" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="660" y="490" as="sourcePoint"/>
+                        <mxPoint x="740" y="490" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-112" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-92" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-95" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="660" y="590" as="sourcePoint"/>
+                        <mxPoint x="740" y="590" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-113" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-95" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-98" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="650" y="700" as="sourcePoint"/>
+                        <mxPoint x="730" y="700" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-114" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-98" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-101" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="560" y="800" as="sourcePoint"/>
+                        <mxPoint x="640" y="800" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-115" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-101" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.885;entryY=0.108;entryDx=0;entryDy=0;entryPerimeter=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-105" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="760" y="860" as="sourcePoint"/>
+                        <mxPoint x="840" y="860" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-116" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-104" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-107" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="640" y="970" as="sourcePoint"/>
+                        <mxPoint x="720" y="970" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="week3" id="Mupg5C9NtnT1PWmmJgb9-117">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="310" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-118" parent="Mupg5C9NtnT1PWmmJgb9-117" style="whiteSpace=wrap;html=1;" value="Introduction to Circular Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-119" parent="Mupg5C9NtnT1PWmmJgb9-117" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="W03intro" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,Xt66u6ultstlK3TwPRQf" tags="week3" id="Mupg5C9NtnT1PWmmJgb9-120">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="410" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-121" parent="Mupg5C9NtnT1PWmmJgb9-120" style="whiteSpace=wrap;html=1;" value="Circular Motion&lt;div&gt;Position and Velocity&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-122" parent="Mupg5C9NtnT1PWmmJgb9-120" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Lesson 8&amp;nbsp;" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,ZR3zCL8OiL3K59yxluRr" tags="week3" id="Mupg5C9NtnT1PWmmJgb9-123">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="510" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-124" parent="Mupg5C9NtnT1PWmmJgb9-123" style="whiteSpace=wrap;html=1;" value="Uniform Circular Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-125" parent="Mupg5C9NtnT1PWmmJgb9-123" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Lesson 9&amp;nbsp;" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,QA74xNgV4JmHxzI22amx" tags="week3" id="Mupg5C9NtnT1PWmmJgb9-126">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="610" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-127" parent="Mupg5C9NtnT1PWmmJgb9-126" style="whiteSpace=wrap;html=1;" value="Circular Motion&lt;div&gt;Acceleration&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-128" parent="Mupg5C9NtnT1PWmmJgb9-126" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Lesson 10" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,k-UvQOJrFQdRdPBNvjsh" tags="week3" id="Mupg5C9NtnT1PWmmJgb9-129">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="715" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-130" parent="Mupg5C9NtnT1PWmmJgb9-129" style="whiteSpace=wrap;html=1;" value="Newton&#39;s 2nd Law and Circular Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-131" parent="Mupg5C9NtnT1PWmmJgb9-129" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Lesson 11" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,QuKG75LVpx4Q1Y2QEYwD" tags="week3" id="Mupg5C9NtnT1PWmmJgb9-132">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="560" y="820" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-133" parent="Mupg5C9NtnT1PWmmJgb9-132" style="whiteSpace=wrap;html=1;" value="Problem Solving" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-134" parent="Mupg5C9NtnT1PWmmJgb9-132" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Practice 3" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-135" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-6" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-118" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="630" y="280" as="sourcePoint"/>
+                        <mxPoint x="710" y="280" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-136" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-118" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-121" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="730" y="380" as="sourcePoint"/>
+                        <mxPoint x="810" y="380" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-137" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-121" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-124" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="800" y="480" as="sourcePoint"/>
+                        <mxPoint x="880" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-138" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-124" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-127" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="800" y="610" as="sourcePoint"/>
+                        <mxPoint x="880" y="610" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-139" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-127" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-130" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="750" y="650" as="sourcePoint"/>
+                        <mxPoint x="830" y="650" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-140" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-130" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-133" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="770" y="840" as="sourcePoint"/>
+                        <mxPoint x="850" y="840" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="week4" id="Mupg5C9NtnT1PWmmJgb9-142">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="740" y="310" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-143" parent="Mupg5C9NtnT1PWmmJgb9-142" style="whiteSpace=wrap;html=1;" value="Introduction" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-144" parent="Mupg5C9NtnT1PWmmJgb9-142" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="W04intro" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,Pe7udgbBd0Nr1g40J-yU" tags="week4" id="Mupg5C9NtnT1PWmmJgb9-145">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="740" y="410" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-146" parent="Mupg5C9NtnT1PWmmJgb9-145" style="whiteSpace=wrap;html=1;" value="Pulleys and Constraints" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-147" parent="Mupg5C9NtnT1PWmmJgb9-145" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Lesson 12" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,ij0vlcJoOMpr3r3M0BSy" tags="week4" id="Mupg5C9NtnT1PWmmJgb9-148">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="740" y="510" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-149" parent="Mupg5C9NtnT1PWmmJgb9-148" style="whiteSpace=wrap;html=1;" value="Massive Rope" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-150" parent="Mupg5C9NtnT1PWmmJgb9-148" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Lesson 13" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,JLTUwGgQv5JvfwosF7QK" tags="week4" id="Mupg5C9NtnT1PWmmJgb9-151">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="740" y="610" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-152" parent="Mupg5C9NtnT1PWmmJgb9-151" style="whiteSpace=wrap;html=1;" value="Resistive Force" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-153" parent="Mupg5C9NtnT1PWmmJgb9-151" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Lesson 14" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <UserObject label="" link="data:page/id,kZE1vswr4MQVi1qI63U9" tags="week4" id="Mupg5C9NtnT1PWmmJgb9-154">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="740" y="710" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-155" parent="Mupg5C9NtnT1PWmmJgb9-154" style="whiteSpace=wrap;html=1;" value="Stellar Structure" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-156" parent="Mupg5C9NtnT1PWmmJgb9-154" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Deep Dive" vertex="1">
+                    <mxGeometry height="20" width="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-157" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-8" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-143" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="930" y="310" as="sourcePoint"/>
+                        <mxPoint x="1010" y="310" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-159" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-143" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-146" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="980" y="420" as="sourcePoint"/>
+                        <mxPoint x="1060" y="420" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-160" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-146" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-149" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="1000" y="480" as="sourcePoint"/>
+                        <mxPoint x="1080" y="480" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-161" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-149" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-152" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="970" y="500" as="sourcePoint"/>
+                        <mxPoint x="1050" y="500" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Mupg5C9NtnT1PWmmJgb9-162" edge="1" parent="1" source="Mupg5C9NtnT1PWmmJgb9-152" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="Mupg5C9NtnT1PWmmJgb9-155" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="970" y="640" as="sourcePoint"/>
+                        <mxPoint x="1050" y="640" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" link="data:action/json,{&quot;actions&quot;:[{&quot;toggle&quot;:{&quot;tags&quot;:[&quot;header&quot;]}}]}" id="dfGCOmrRQUEAiqa0dVbx-4">
+                    <mxCell connectable="0" parent="1" style="group" vertex="1">
+                        <mxGeometry height="90" width="520" x="70" y="60" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dfGCOmrRQUEAiqa0dVbx-2" parent="dfGCOmrRQUEAiqa0dVbx-4" style="whiteSpace=wrap;html=1;" value="&lt;h1 id=&quot;8011x-mechanics---kinematics-and-dynamics&quot; style=&quot;box-sizing: border-box; margin: 24px 0px 16px; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgb(234, 236, 239); color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start; background-color: transparent;&quot;&gt;&amp;nbsp;Mechanics - Kinematics and Dynamics&lt;/h1&gt;&lt;ol style=&quot;box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; font-size: 16px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;/ol&gt;" vertex="1">
+                    <mxGeometry height="70" width="480" x="40" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfGCOmrRQUEAiqa0dVbx-3" parent="dfGCOmrRQUEAiqa0dVbx-4" style="whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="&lt;h1 id=&quot;8011x-mechanics---kinematics-and-dynamics&quot; style=&quot;scrollbar-color: rgba(100, 100, 100, 0.4) rgb(255, 255, 255); background-color: transparent; box-sizing: border-box; margin: 24px 0px 16px; line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid rgb(234, 236, 239); color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; text-align: start;&quot;&gt;8.01.1x.&lt;/h1&gt;" vertex="1">
+                    <mxGeometry height="45" width="100" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="5Ck_VZh1bLOPYxpir3zT" name="Lesson 1">
+        <mxGraphModel dx="866" dy="765" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="QYY09zyiHzuoMpGW_OIB-0"/>
+                <mxCell id="QYY09zyiHzuoMpGW_OIB-1" parent="QYY09zyiHzuoMpGW_OIB-0"/>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-0" connectable="0" parent="QYY09zyiHzuoMpGW_OIB-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-1" connectable="0" parent="lZQlKY30mUHs1ch5KIny-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-0" connectable="0" parent="lZQlKY30mUHs1ch5KIny-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-8" connectable="0" parent="wI5tMK68RiIfuykG3mqx-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-2" parent="wI5tMK68RiIfuykG3mqx-8" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp;Coordinate Systems and Unit Vectors in 1D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-3" parent="wI5tMK68RiIfuykG3mqx-8" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L1V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-4" connectable="0" parent="QYY09zyiHzuoMpGW_OIB-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-5" connectable="0" parent="lZQlKY30mUHs1ch5KIny-4" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-7" connectable="0" parent="lZQlKY30mUHs1ch5KIny-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-6" parent="wI5tMK68RiIfuykG3mqx-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Position Vector in 1D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-7" parent="wI5tMK68RiIfuykG3mqx-7" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L1V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-8" connectable="0" parent="QYY09zyiHzuoMpGW_OIB-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-9" connectable="0" parent="lZQlKY30mUHs1ch5KIny-8" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-6" connectable="0" parent="lZQlKY30mUHs1ch5KIny-9" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-10" parent="wI5tMK68RiIfuykG3mqx-6" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Displacement Vector in 1D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-11" parent="wI5tMK68RiIfuykG3mqx-6" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L1V3" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-12" connectable="0" parent="QYY09zyiHzuoMpGW_OIB-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-13" connectable="0" parent="lZQlKY30mUHs1ch5KIny-12" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-1" connectable="0" parent="lZQlKY30mUHs1ch5KIny-13" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-5" connectable="0" parent="wI5tMK68RiIfuykG3mqx-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-14" parent="wI5tMK68RiIfuykG3mqx-5" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Average Velocity in 1D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-15" parent="wI5tMK68RiIfuykG3mqx-5" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L1V4" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-16" connectable="0" parent="QYY09zyiHzuoMpGW_OIB-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="360" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-17" connectable="0" parent="lZQlKY30mUHs1ch5KIny-16" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-2" connectable="0" parent="lZQlKY30mUHs1ch5KIny-17" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-4" connectable="0" parent="wI5tMK68RiIfuykG3mqx-2" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-18" parent="wI5tMK68RiIfuykG3mqx-4" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Instantaneous Velocity in 1D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-19" parent="wI5tMK68RiIfuykG3mqx-4" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L1V5" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-20" connectable="0" parent="QYY09zyiHzuoMpGW_OIB-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="80" width="140" x="50" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-21" connectable="0" parent="lZQlKY30mUHs1ch5KIny-20" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="wI5tMK68RiIfuykG3mqx-3" connectable="0" parent="lZQlKY30mUHs1ch5KIny-21" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-22" parent="wI5tMK68RiIfuykG3mqx-3" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;&amp;nbsp; &amp;nbsp; Worked Example&lt;/font&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Derivatives in Kinematics&amp;nbsp;&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;(NASA-gravity)&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="70" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="lZQlKY30mUHs1ch5KIny-23" parent="wI5tMK68RiIfuykG3mqx-3" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L1V6" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="QyL5Exvm2XoNxQj8qQv9" name="Lesson 2">
+        <mxGraphModel dx="866" dy="765" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="tvN97VItYcki2ztn1V6M-0"/>
+                <mxCell id="tvN97VItYcki2ztn1V6M-1" parent="tvN97VItYcki2ztn1V6M-0"/>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-0" connectable="0" parent="tvN97VItYcki2ztn1V6M-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-1" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="UMFMoUiCiIzC7giBL-kR-2" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-2" parent="UMFMoUiCiIzC7giBL-kR-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Introduction to Acceleration&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-3" parent="UMFMoUiCiIzC7giBL-kR-2" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L2V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-4" connectable="0" parent="tvN97VItYcki2ztn1V6M-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-5" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-4" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="UMFMoUiCiIzC7giBL-kR-1" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-6" parent="UMFMoUiCiIzC7giBL-kR-1" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Acceleration in 1D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-7" parent="UMFMoUiCiIzC7giBL-kR-1" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L2V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-8" connectable="0" parent="tvN97VItYcki2ztn1V6M-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-9" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-8" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-10" parent="fxCJoskoVZEvwYuz3Q7A-9" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Acceleration from Position&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-11" parent="fxCJoskoVZEvwYuz3Q7A-9" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L2V3" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-12" connectable="0" parent="tvN97VItYcki2ztn1V6M-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-13" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-12" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="UMFMoUiCiIzC7giBL-kR-0" connectable="0" parent="fxCJoskoVZEvwYuz3Q7A-13" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-14" parent="UMFMoUiCiIzC7giBL-kR-0" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Integration&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="fxCJoskoVZEvwYuz3Q7A-15" parent="UMFMoUiCiIzC7giBL-kR-0" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L2V4" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="p7QwxqbuMCxpHphesT2j" name="Lesson 3">
+        <mxGraphModel dx="601" dy="531" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="9_bCzejuciAyPHKm3MG2-0"/>
+                <mxCell id="9_bCzejuciAyPHKm3MG2-1" parent="9_bCzejuciAyPHKm3MG2-0"/>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-0" connectable="0" parent="9_bCzejuciAyPHKm3MG2-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="20" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-1" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-2" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-3" parent="3zMoxfvSekhtvYH6zxv4-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Coordinate System and Position Vector in 2D&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-4" parent="3zMoxfvSekhtvYH6zxv4-2" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L3V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-5" connectable="0" parent="9_bCzejuciAyPHKm3MG2-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="20" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-6" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-7" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-8" parent="3zMoxfvSekhtvYH6zxv4-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Instantaneous Velocity in 2D&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-9" parent="3zMoxfvSekhtvYH6zxv4-7" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L3V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-10" connectable="0" parent="9_bCzejuciAyPHKm3MG2-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="20" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-11" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-10" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-12" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-11" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-13" parent="3zMoxfvSekhtvYH6zxv4-12" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Instantaneous Acceleration in 2D&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-14" parent="3zMoxfvSekhtvYH6zxv4-12" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L3V3" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-15" connectable="0" parent="9_bCzejuciAyPHKm3MG2-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="20" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-16" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-15" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-17" connectable="0" parent="3zMoxfvSekhtvYH6zxv4-16" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-18" parent="3zMoxfvSekhtvYH6zxv4-17" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Projectile Motion&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="3zMoxfvSekhtvYH6zxv4-19" parent="3zMoxfvSekhtvYH6zxv4-17" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="L3V4" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="W1W4j7wY0mVd1FLGHDKB" name="Practice 1">
+        <mxGraphModel dx="1102" dy="526" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="PrykHDpyFlKJzI4qaam7-0"/>
+                <mxCell id="PrykHDpyFlKJzI4qaam7-1" parent="PrykHDpyFlKJzI4qaam7-0"/>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-0" connectable="0" parent="PrykHDpyFlKJzI4qaam7-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-1" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-2" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-3" parent="cSR7QMk1fBiOwI73iDZ4-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Three Questions Before Starting&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-4" parent="cSR7QMk1fBiOwI73iDZ4-2" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="W1PSv1" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-16" connectable="0" parent="PrykHDpyFlKJzI4qaam7-1" style="group" value="" vertex="1">
+                    <mxGeometry height="90" width="140" x="40" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-5" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-16" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="80" width="140" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-6" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-5" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-7" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-6" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-8" parent="cSR7QMk1fBiOwI73iDZ4-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Multiple Objects&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;One stage of motion each&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-9" parent="cSR7QMk1fBiOwI73iDZ4-7" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="W1PSv2" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-15" parent="cSR7QMk1fBiOwI73iDZ4-16" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;" value="Category 1" vertex="1">
+                    <mxGeometry height="20" width="70" x="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-17" connectable="0" parent="PrykHDpyFlKJzI4qaam7-1" style="group" value="" vertex="1">
+                    <mxGeometry height="90" width="140" x="40" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-18" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-17" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="80" width="140" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-19" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-18" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-20" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-19" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-21" parent="cSR7QMk1fBiOwI73iDZ4-20" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Multiple Stages of Motion&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-22" parent="cSR7QMk1fBiOwI73iDZ4-20" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="W1PSv3" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-23" parent="cSR7QMk1fBiOwI73iDZ4-17" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;" value="Category 2" vertex="1">
+                    <mxGeometry height="20" width="70" x="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-24" connectable="0" parent="PrykHDpyFlKJzI4qaam7-1" style="group" value="" vertex="1">
+                    <mxGeometry height="90" width="140" x="40" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-25" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-24" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="80" width="140" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-26" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-25" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-27" connectable="0" parent="cSR7QMk1fBiOwI73iDZ4-26" style="group" value="" vertex="1">
+                    <mxGeometry height="80" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-28" parent="cSR7QMk1fBiOwI73iDZ4-27" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Special Conditions to Apply&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-29" parent="cSR7QMk1fBiOwI73iDZ4-27" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="W1PSv4" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="cSR7QMk1fBiOwI73iDZ4-30" parent="cSR7QMk1fBiOwI73iDZ4-24" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;" value="Category 3" vertex="1">
+                    <mxGeometry height="20" width="70" x="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="h-TgQEcfrnFYfGpzVf54-0" connectable="0" parent="PrykHDpyFlKJzI4qaam7-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="h-TgQEcfrnFYfGpzVf54-1" connectable="0" parent="h-TgQEcfrnFYfGpzVf54-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="h-TgQEcfrnFYfGpzVf54-2" connectable="0" parent="h-TgQEcfrnFYfGpzVf54-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="h-TgQEcfrnFYfGpzVf54-3" parent="h-TgQEcfrnFYfGpzVf54-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;color: rgb(36, 41, 46); font-family: -apple-system, BlinkMacSystemFont, &amp;quot;Segoe UI&amp;quot;, Helvetica, Arial, sans-serif, &amp;quot;Apple Color Emoji&amp;quot;, &amp;quot;Segoe UI Emoji&amp;quot;, &amp;quot;Segoe UI Symbol&amp;quot;; background-color: rgb(255, 255, 255);&quot;&gt;&lt;font&gt;Combining the 3 Categories&lt;/font&gt;&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="h-TgQEcfrnFYfGpzVf54-4" parent="h-TgQEcfrnFYfGpzVf54-2" style="whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="W1PSv5" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="-imB0xj5E3TtQy0umbdp" name="Lesson 4">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="sRuIJwI8b_BwzqzYAlWw-0"/>
+                <mxCell id="sRuIJwI8b_BwzqzYAlWw-1" parent="sRuIJwI8b_BwzqzYAlWw-0"/>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-0" connectable="0" parent="sRuIJwI8b_BwzqzYAlWw-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-1" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-2" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-3" parent="e8iroEMJ0IJpTKgrYLyx-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Newton&#39;s First and Second Laws&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-4" parent="e8iroEMJ0IJpTKgrYLyx-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L4V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-5" connectable="0" parent="sRuIJwI8b_BwzqzYAlWw-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-6" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-7" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-8" parent="e8iroEMJ0IJpTKgrYLyx-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Newton&#39;s Third Law&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-9" parent="e8iroEMJ0IJpTKgrYLyx-7" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L4V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-10" connectable="0" parent="sRuIJwI8b_BwzqzYAlWw-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-11" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-10" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-12" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-11" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-13" parent="e8iroEMJ0IJpTKgrYLyx-12" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Reference Frames&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-14" parent="e8iroEMJ0IJpTKgrYLyx-12" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L4V3" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-15" connectable="0" parent="sRuIJwI8b_BwzqzYAlWw-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-16" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-15" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-17" connectable="0" parent="e8iroEMJ0IJpTKgrYLyx-16" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-18" parent="e8iroEMJ0IJpTKgrYLyx-17" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Non-Inertial Reference Frames&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8iroEMJ0IJpTKgrYLyx-19" parent="e8iroEMJ0IJpTKgrYLyx-17" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L4V4" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="4yPW-Tn6KfWgPKArJ3Ud" name="Lesson 5">
+        <mxGraphModel dx="499" dy="437" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="CmlpQr4pUdJmenyRkrv9-0"/>
+                <mxCell id="CmlpQr4pUdJmenyRkrv9-1" parent="CmlpQr4pUdJmenyRkrv9-0"/>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-0" connectable="0" parent="CmlpQr4pUdJmenyRkrv9-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-1" connectable="0" parent="Tc-CuHr-ofHKLSbnq1mY-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-2" connectable="0" parent="Tc-CuHr-ofHKLSbnq1mY-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-3" parent="Tc-CuHr-ofHKLSbnq1mY-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Universal Law of Gravitation&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-4" parent="Tc-CuHr-ofHKLSbnq1mY-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L5V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-5" connectable="0" parent="CmlpQr4pUdJmenyRkrv9-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-6" connectable="0" parent="Tc-CuHr-ofHKLSbnq1mY-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-7" connectable="0" parent="Tc-CuHr-ofHKLSbnq1mY-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-8" parent="Tc-CuHr-ofHKLSbnq1mY-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Worked Example&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Gravity Superposition&lt;/span&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-9" parent="Tc-CuHr-ofHKLSbnq1mY-7" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L5V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-10" connectable="0" parent="CmlpQr4pUdJmenyRkrv9-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="30" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-11" connectable="0" parent="Tc-CuHr-ofHKLSbnq1mY-10" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-12" connectable="0" parent="Tc-CuHr-ofHKLSbnq1mY-11" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-13" parent="Tc-CuHr-ofHKLSbnq1mY-12" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Gravity at the surface of the Earth : The value of g.&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="Tc-CuHr-ofHKLSbnq1mY-14" parent="Tc-CuHr-ofHKLSbnq1mY-12" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L5V3" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="5JnRwtfRQkZRr6A-nG-b" name="Lesson 6">
+        <mxGraphModel dx="864" dy="756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="qWNPl2puqKkSGucHHcXs-0"/>
+                <mxCell id="qWNPl2puqKkSGucHHcXs-1" parent="qWNPl2puqKkSGucHHcXs-0"/>
+                <mxCell id="vY0gsky4yzlhLflUIByX-0" connectable="0" parent="qWNPl2puqKkSGucHHcXs-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-1" connectable="0" parent="vY0gsky4yzlhLflUIByX-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-2" connectable="0" parent="vY0gsky4yzlhLflUIByX-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-3" parent="vY0gsky4yzlhLflUIByX-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Contact Forces&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-4" parent="vY0gsky4yzlhLflUIByX-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L6V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-5" connectable="0" parent="qWNPl2puqKkSGucHHcXs-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-6" connectable="0" parent="vY0gsky4yzlhLflUIByX-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-7" connectable="0" parent="vY0gsky4yzlhLflUIByX-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-8" parent="vY0gsky4yzlhLflUIByX-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Static Friction&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="vY0gsky4yzlhLflUIByX-9" parent="vY0gsky4yzlhLflUIByX-7" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L6V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="4y-Vn2DE5spiz4AV0QL7" name="Lesson 7">
+        <mxGraphModel dx="720" dy="630" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="bXyHDIfVlh_93N2OuRoL-0"/>
+                <mxCell id="bXyHDIfVlh_93N2OuRoL-1" parent="bXyHDIfVlh_93N2OuRoL-0"/>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-0" connectable="0" parent="bXyHDIfVlh_93N2OuRoL-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-1" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-2" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-3" parent="9r0FzfrfUA2I-A2gczwX-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Pushing Pulling and Tension&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-4" parent="9r0FzfrfUA2I-A2gczwX-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L7V1" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-5" connectable="0" parent="bXyHDIfVlh_93N2OuRoL-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-6" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-7" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-8" parent="9r0FzfrfUA2I-A2gczwX-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Ideal Rope&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-9" parent="9r0FzfrfUA2I-A2gczwX-7" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L7V2" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-10" connectable="0" parent="bXyHDIfVlh_93N2OuRoL-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-11" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-10" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-12" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-11" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-13" parent="9r0FzfrfUA2I-A2gczwX-12" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Solving Pulley Systems&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-14" parent="9r0FzfrfUA2I-A2gczwX-12" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L7V3" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-15" connectable="0" parent="bXyHDIfVlh_93N2OuRoL-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-16" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-15" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-17" connectable="0" parent="9r0FzfrfUA2I-A2gczwX-16" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-18" parent="9r0FzfrfUA2I-A2gczwX-17" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Hooke&#39;s Law&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="9r0FzfrfUA2I-A2gczwX-19" parent="9r0FzfrfUA2I-A2gczwX-17" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="L7V4" vertex="1">
+                    <mxGeometry height="20" width="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="w_iT5MMSWuWs2TOZNswB" name="Deep Dive 1">
+        <mxGraphModel dx="600" dy="524" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="jeVABYfXrwtE4J2P1xUv-0"/>
+                <mxCell id="jeVABYfXrwtE4J2P1xUv-1" parent="jeVABYfXrwtE4J2P1xUv-0"/>
+                <mxCell id="w1LQt56Zdz0Xvzw3pxyg-0" connectable="0" parent="jeVABYfXrwtE4J2P1xUv-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="20" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="w1LQt56Zdz0Xvzw3pxyg-1" connectable="0" parent="w1LQt56Zdz0Xvzw3pxyg-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="w1LQt56Zdz0Xvzw3pxyg-2" connectable="0" parent="w1LQt56Zdz0Xvzw3pxyg-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="w1LQt56Zdz0Xvzw3pxyg-3" parent="w1LQt56Zdz0Xvzw3pxyg-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Friction at the Nanoscale&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="w1LQt56Zdz0Xvzw3pxyg-4" parent="w1LQt56Zdz0Xvzw3pxyg-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Deep Dive" vertex="1">
+                    <mxGeometry height="20" width="70" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="5E5RhQGyTpkHWMgblaEL" name="Skill Challenge">
+        <mxGraphModel dx="864" dy="756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="Rcw5oXJPX3GZdohTwf_m-0"/>
+                <mxCell id="Rcw5oXJPX3GZdohTwf_m-1" parent="Rcw5oXJPX3GZdohTwf_m-0"/>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-0" connectable="0" parent="Rcw5oXJPX3GZdohTwf_m-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="160" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-1" connectable="0" parent="QyWD-rQ6nXGvRjvW5S-o-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-2" connectable="0" parent="QyWD-rQ6nXGvRjvW5S-o-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-3" parent="QyWD-rQ6nXGvRjvW5S-o-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Newton&#39;s 3rd Law Pairs&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="137.14285714285714" x="22.857142857142854" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-4" parent="QyWD-rQ6nXGvRjvW5S-o-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SC2v1" vertex="1">
+                    <mxGeometry height="20" width="45.71428571428571" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-5" connectable="0" parent="Rcw5oXJPX3GZdohTwf_m-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="160" x="40" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-6" connectable="0" parent="QyWD-rQ6nXGvRjvW5S-o-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-7" connectable="0" parent="QyWD-rQ6nXGvRjvW5S-o-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-8" parent="QyWD-rQ6nXGvRjvW5S-o-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Internal and External Forces&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="137.14285714285714" x="22.857142857142854" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-9" parent="QyWD-rQ6nXGvRjvW5S-o-7" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SC2v2" vertex="1">
+                    <mxGeometry height="20" width="45.71428571428571" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-11" connectable="0" parent="Rcw5oXJPX3GZdohTwf_m-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="160" x="40" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-12" connectable="0" parent="QyWD-rQ6nXGvRjvW5S-o-11" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-13" connectable="0" parent="QyWD-rQ6nXGvRjvW5S-o-12" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-14" parent="QyWD-rQ6nXGvRjvW5S-o-13" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Applying Newton&#39;s 2nd Law&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="137.14285714285714" x="22.857142857142854" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="QyWD-rQ6nXGvRjvW5S-o-15" parent="QyWD-rQ6nXGvRjvW5S-o-13" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="SC2v3" vertex="1">
+                    <mxGeometry height="20" width="45.71428571428571" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="kumNw3LuKOtaUWSNCJzT" name="Practice 2">
+        <mxGraphModel dx="864" dy="756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="3MfWzAUneYjbUTPlNLdW-0"/>
+                <mxCell id="3MfWzAUneYjbUTPlNLdW-1" parent="3MfWzAUneYjbUTPlNLdW-0"/>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-0" connectable="0" parent="3MfWzAUneYjbUTPlNLdW-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="150" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-1" connectable="0" parent="UcLVlLbNJKpLPfDwc_rZ-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-2" connectable="0" parent="UcLVlLbNJKpLPfDwc_rZ-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-3" parent="UcLVlLbNJKpLPfDwc_rZ-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Sliding Block&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="128.57142857142856" x="21.428571428571427" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-4" parent="UcLVlLbNJKpLPfDwc_rZ-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="W2PSv1" vertex="1">
+                    <mxGeometry height="20" width="56.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-5" connectable="0" parent="3MfWzAUneYjbUTPlNLdW-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="150" x="40" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-6" connectable="0" parent="UcLVlLbNJKpLPfDwc_rZ-5" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-7" connectable="0" parent="UcLVlLbNJKpLPfDwc_rZ-6" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-8" parent="UcLVlLbNJKpLPfDwc_rZ-7" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Pushing Stacked Blocks&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="128.57142857142856" x="21.428571428571427" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-9" parent="UcLVlLbNJKpLPfDwc_rZ-7" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="W2PSv2" vertex="1">
+                    <mxGeometry height="20" width="56.25" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-10" connectable="0" parent="3MfWzAUneYjbUTPlNLdW-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="150" x="40" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-11" connectable="0" parent="UcLVlLbNJKpLPfDwc_rZ-10" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-12" connectable="0" parent="UcLVlLbNJKpLPfDwc_rZ-11" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-13" parent="UcLVlLbNJKpLPfDwc_rZ-12" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Window Washer Problem&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="128.57142857142856" x="21.428571428571427" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="UcLVlLbNJKpLPfDwc_rZ-14" parent="UcLVlLbNJKpLPfDwc_rZ-12" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="W2PSv3" vertex="1">
+                    <mxGeometry height="20" width="56.25" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="Xt66u6ultstlK3TwPRQf" name="Lesson 8">
+        <mxGraphModel dx="720" dy="630" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="WGVuVrAB-O5z7qhsXhEX-0"/>
+                <mxCell id="WGVuVrAB-O5z7qhsXhEX-1" parent="WGVuVrAB-O5z7qhsXhEX-0"/>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-0" connectable="0" parent="WGVuVrAB-O5z7qhsXhEX-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-1" parent="VhcTPhQ21c8P5aXEKIhx-0" style="whiteSpace=wrap;html=1;" value="Polar Coordinates" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-2" parent="VhcTPhQ21c8P5aXEKIhx-0" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L8V1" vertex="1">
+                    <mxGeometry height="20" width="40" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-3" connectable="0" parent="WGVuVrAB-O5z7qhsXhEX-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-4" parent="VhcTPhQ21c8P5aXEKIhx-3" style="whiteSpace=wrap;html=1;" value="Position and Unit Vectors in Polar Coordinates" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-5" parent="VhcTPhQ21c8P5aXEKIhx-3" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L8V2" vertex="1">
+                    <mxGeometry height="20" width="40" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-7" connectable="0" parent="WGVuVrAB-O5z7qhsXhEX-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="280" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-8" parent="VhcTPhQ21c8P5aXEKIhx-7" style="whiteSpace=wrap;html=1;" value="Velocity in Polar Coordinates" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-9" parent="VhcTPhQ21c8P5aXEKIhx-7" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L8V3" vertex="1">
+                    <mxGeometry height="20" width="40" y="-10" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-10" connectable="0" parent="WGVuVrAB-O5z7qhsXhEX-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="50" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-11" parent="VhcTPhQ21c8P5aXEKIhx-10" style="whiteSpace=wrap;html=1;" value="Angular Velocity" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="VhcTPhQ21c8P5aXEKIhx-12" parent="VhcTPhQ21c8P5aXEKIhx-10" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L8V4" vertex="1">
+                    <mxGeometry height="20" width="40" y="-10" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="ZR3zCL8OiL3K59yxluRr" name="Lesson 9">
+        <mxGraphModel dx="720" dy="630" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="2kvRWBLO8dUPfc8VoXof-0"/>
+                <mxCell id="2kvRWBLO8dUPfc8VoXof-1" parent="2kvRWBLO8dUPfc8VoXof-0"/>
+                <mxCell id="OD-dT5uXfzC_k3d9ovm6-0" parent="2kvRWBLO8dUPfc8VoXof-1" style="whiteSpace=wrap;html=1;" value="Uniform Circular Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="OD-dT5uXfzC_k3d9ovm6-1" parent="2kvRWBLO8dUPfc8VoXof-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L9V1" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="9YdVExq4DtAryULAkcBB-0" parent="2kvRWBLO8dUPfc8VoXof-1" style="whiteSpace=wrap;html=1;" value="Uniform Circular Motion - Direction of the Acceleration" vertex="1">
+                    <mxGeometry height="70" width="130" x="60" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="9YdVExq4DtAryULAkcBB-1" parent="2kvRWBLO8dUPfc8VoXof-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L9V2" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="170" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="QA74xNgV4JmHxzI22amx" name="Lesson 10">
+        <mxGraphModel dx="600" dy="525" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="RaHOwwyfd4nos-fbakSv-0"/>
+                <mxCell id="RaHOwwyfd4nos-fbakSv-1" parent="RaHOwwyfd4nos-fbakSv-0"/>
+                <mxCell id="RULkUZLUQvGcGDm53pYk-0" parent="RaHOwwyfd4nos-fbakSv-1" style="whiteSpace=wrap;html=1;" value="Circular Motion&lt;div&gt;Acceleration&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="RULkUZLUQvGcGDm53pYk-1" parent="RaHOwwyfd4nos-fbakSv-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L10v1" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="RULkUZLUQvGcGDm53pYk-2" parent="RaHOwwyfd4nos-fbakSv-1" style="whiteSpace=wrap;html=1;" value="Angular Acceleration" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="RULkUZLUQvGcGDm53pYk-3" parent="RaHOwwyfd4nos-fbakSv-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L10v2" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="RULkUZLUQvGcGDm53pYk-4" parent="RaHOwwyfd4nos-fbakSv-1" style="whiteSpace=wrap;html=1;" value="Worked Example&lt;div&gt;Angular Position from Angular Acceleration&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="RULkUZLUQvGcGDm53pYk-5" parent="RaHOwwyfd4nos-fbakSv-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L10v3" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="240" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="k-UvQOJrFQdRdPBNvjsh" name="Lesson 11">
+        <mxGraphModel dx="499" dy="437" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="U4jCu8XTDfHU0t-oepc5-0"/>
+                <mxCell id="U4jCu8XTDfHU0t-oepc5-1" parent="U4jCu8XTDfHU0t-oepc5-0"/>
+                <mxCell id="oLpVZgetmna8X7mhktKW-0" parent="U4jCu8XTDfHU0t-oepc5-1" style="whiteSpace=wrap;html=1;" value="Newton&#39;s 2nd Law and Circular Motion" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="oLpVZgetmna8X7mhktKW-1" parent="U4jCu8XTDfHU0t-oepc5-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L11v1" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="oLpVZgetmna8X7mhktKW-2" parent="U4jCu8XTDfHU0t-oepc5-1" style="whiteSpace=wrap;html=1;" value="Worked Example - Car on a Banked Turn" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="oLpVZgetmna8X7mhktKW-3" parent="U4jCu8XTDfHU0t-oepc5-1" style="whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="L11v2" vertex="1">
+                    <mxGeometry height="20" width="40" x="40" y="150" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="QuKG75LVpx4Q1Y2QEYwD" name="Practice 3">
+        <mxGraphModel dx="864" dy="756" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="_w4WlROeSLbPJC5Jytql-0"/>
+                <mxCell id="_w4WlROeSLbPJC5Jytql-1" parent="_w4WlROeSLbPJC5Jytql-0"/>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="Pe7udgbBd0Nr1g40J-yU" name="Lesson 12">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="TQTzWrbl3tRLD-sr_nmy-0"/>
+                <mxCell id="TQTzWrbl3tRLD-sr_nmy-1" parent="TQTzWrbl3tRLD-sr_nmy-0"/>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-0" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;" value="Set up the Equations" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-1" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L12v1" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-2" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#A50040;fontColor=#ffffff;" value="Pulley Problem" vertex="1">
+                    <mxGeometry height="30" width="95" x="72.5" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-3" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Part I" vertex="1">
+                    <mxGeometry height="20" width="50" x="150" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-4" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;" value="Constraint Condition" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-5" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L12v2" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-6" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#A50040;fontColor=#ffffff;" value="Pulley Problem" vertex="1">
+                    <mxGeometry height="30" width="95" x="72.5" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-7" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Part II" vertex="1">
+                    <mxGeometry height="20" width="50" x="150" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-8" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;" value="Constraints and Virtual Displacement Arguments" vertex="1">
+                    <mxGeometry height="80" width="120" x="60" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-9" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L12v3" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-10" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#A50040;fontColor=#ffffff;" value="Pulley Problem" vertex="1">
+                    <mxGeometry height="30" width="95" x="72.5" y="400" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-11" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Part III" vertex="1">
+                    <mxGeometry height="20" width="50" x="150" y="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-12" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;" value="Solving the System of Equations" vertex="1">
+                    <mxGeometry height="70" width="120" x="60" y="470" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-13" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L12v4" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-14" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#d80073;strokeColor=#A50040;fontColor=#ffffff;" value="Pulley Problem" vertex="1">
+                    <mxGeometry height="30" width="95" x="72.5" y="530" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-15" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Part IV" vertex="1">
+                    <mxGeometry height="20" width="50" x="150" y="460" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-16" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;" value="2 Blocks and 2 Pulleys" vertex="1">
+                    <mxGeometry height="70" width="120" x="60" y="590" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-17" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L12v5" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="580" as="geometry"/>
+                </mxCell>
+                <mxCell id="pvyH5k71GaeYSQJ2E6eV-18" parent="TQTzWrbl3tRLD-sr_nmy-1" style="whiteSpace=wrap;html=1;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="L12WE3" vertex="1">
+                    <mxGeometry height="20" width="50" x="95" y="580" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="ij0vlcJoOMpr3r3M0BSy" name="Lesson 13">
+        <mxGraphModel dx="1268" dy="526" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="Gg2loKuzlxm2KN5-lblk-0"/>
+                <mxCell id="Gg2loKuzlxm2KN5-lblk-1" parent="Gg2loKuzlxm2KN5-lblk-0"/>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-0" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;Massive Rope Hanging Between Trees" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-1" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L13v1" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-2" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;fillColor=#6a00ff;strokeColor=#3700CC;fontColor=#ffffff;" value="L13WE1" vertex="1">
+                    <mxGeometry height="20" width="50" x="95" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-3" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;" value="Differential Analysis of a Massive Rope" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-4" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L13v2" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-5" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;" value="Differential Elements" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-6" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L13v3" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-7" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;" value="Density" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="310" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-8" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L13v4" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-9" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;" value="Summary of Differential Analysis" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="_-3400-m6Q-RQ3V7L2Qw-10" parent="Gg2loKuzlxm2KN5-lblk-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L13v5" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="380" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="JLTUwGgQv5JvfwosF7QK" name="Lesson 14">
+        <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="32oL95RkzhGoKG-AVbLZ-0"/>
+                <mxCell id="32oL95RkzhGoKG-AVbLZ-1" parent="32oL95RkzhGoKG-AVbLZ-0"/>
+                <mxCell id="t50A7jztoQCGOgcB2fvb-0" parent="32oL95RkzhGoKG-AVbLZ-1" style="whiteSpace=wrap;html=1;" value="Intro to Resistive Forces" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="t50A7jztoQCGOgcB2fvb-1" parent="32oL95RkzhGoKG-AVbLZ-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L14v1" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="t50A7jztoQCGOgcB2fvb-2" parent="32oL95RkzhGoKG-AVbLZ-1" style="whiteSpace=wrap;html=1;" value="Resistive Forces - Low Speed Case" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="t50A7jztoQCGOgcB2fvb-3" parent="32oL95RkzhGoKG-AVbLZ-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L14v2" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="t50A7jztoQCGOgcB2fvb-4" parent="32oL95RkzhGoKG-AVbLZ-1" style="whiteSpace=wrap;html=1;" value="Resistive Forces - High Speed Case" vertex="1">
+                    <mxGeometry height="60" width="120" x="60" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="t50A7jztoQCGOgcB2fvb-5" parent="32oL95RkzhGoKG-AVbLZ-1" style="whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="L14v3" vertex="1">
+                    <mxGeometry height="20" width="50" x="40" y="250" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="kZE1vswr4MQVi1qI63U9" name="Deep Dive 2">
+        <mxGraphModel dx="917" dy="438" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="PmL393LeIFpKuNZoEm2b-0"/>
+                <mxCell id="PmL393LeIFpKuNZoEm2b-1" parent="PmL393LeIFpKuNZoEm2b-0"/>
+                <mxCell id="vKLOy7JOABriCMuz4kcx-0" connectable="0" parent="PmL393LeIFpKuNZoEm2b-1" style="group;align=right;" value="" vertex="1">
+                    <mxGeometry height="70" width="140" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="vKLOy7JOABriCMuz4kcx-1" connectable="0" parent="vKLOy7JOABriCMuz4kcx-0" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="vKLOy7JOABriCMuz4kcx-2" connectable="0" parent="vKLOy7JOABriCMuz4kcx-1" style="group" value="" vertex="1">
+                    <mxGeometry height="70" width="140" as="geometry"/>
+                </mxCell>
+                <mxCell id="vKLOy7JOABriCMuz4kcx-3" parent="vKLOy7JOABriCMuz4kcx-2" style="whiteSpace=wrap;html=1;align=center;" value="&lt;font color=&quot;#24292e&quot; face=&quot;-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol&quot;&gt;&lt;span style=&quot;background-color: rgb(255, 255, 255);&quot;&gt;Stellar Structure&lt;/span&gt;&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="vKLOy7JOABriCMuz4kcx-4" parent="vKLOy7JOABriCMuz4kcx-2" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Deep Dive" vertex="1">
+                    <mxGeometry height="20" width="70" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram id="hWKBd_5x-2T6hmtqjhEL" name="Prerequist">
+        <mxGraphModel dx="2200" dy="912" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="Axt--FZCspfpAR9HEVQT-0"/>
+                <mxCell id="Axt--FZCspfpAR9HEVQT-1" parent="Axt--FZCspfpAR9HEVQT-0"/>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-0" edge="1" parent="Axt--FZCspfpAR9HEVQT-1" source="dYNGXhZIP2jqFgBAxCcG-2" style="edgeStyle=none;html=1;flowAnimation=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dYNGXhZIP2jqFgBAxCcG-5" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="120" y="160" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <UserObject label="" tags="prerequiste" id="dYNGXhZIP2jqFgBAxCcG-1">
+                    <mxCell connectable="0" parent="Axt--FZCspfpAR9HEVQT-1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="40" y="30" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-2" parent="dYNGXhZIP2jqFgBAxCcG-1" style="whiteSpace=wrap;html=1;" value="Vectors&amp;nbsp; vs Scalars" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-3" parent="dYNGXhZIP2jqFgBAxCcG-1" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="SC0V1" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="prerequiste" id="dYNGXhZIP2jqFgBAxCcG-4">
+                    <mxCell connectable="0" parent="Axt--FZCspfpAR9HEVQT-1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="40" y="130" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-5" parent="dYNGXhZIP2jqFgBAxCcG-4" style="whiteSpace=wrap;html=1;" value="Vector Operators" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-6" parent="dYNGXhZIP2jqFgBAxCcG-4" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="SC0V2" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="prerequiste" id="dYNGXhZIP2jqFgBAxCcG-7">
+                    <mxCell connectable="0" parent="Axt--FZCspfpAR9HEVQT-1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="40" y="230" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-8" parent="dYNGXhZIP2jqFgBAxCcG-7" style="whiteSpace=wrap;html=1;" value="Coordinate Systems and Unit Vectors" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-9" parent="dYNGXhZIP2jqFgBAxCcG-7" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="SC0V3" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="prerequiste" id="dYNGXhZIP2jqFgBAxCcG-10">
+                    <mxCell connectable="0" parent="Axt--FZCspfpAR9HEVQT-1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="40" y="330" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-11" parent="dYNGXhZIP2jqFgBAxCcG-10" style="whiteSpace=wrap;html=1;" value="Vectors - Magnitude and Direction" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-12" parent="dYNGXhZIP2jqFgBAxCcG-10" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="SC0V4" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="prerequiste" id="dYNGXhZIP2jqFgBAxCcG-13">
+                    <mxCell connectable="0" parent="Axt--FZCspfpAR9HEVQT-1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="40" y="440" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-14" parent="dYNGXhZIP2jqFgBAxCcG-13" style="whiteSpace=wrap;html=1;" value="Vector Decomposition into components" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-15" parent="dYNGXhZIP2jqFgBAxCcG-13" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="SC0V5" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <UserObject label="" tags="prerequiste" id="dYNGXhZIP2jqFgBAxCcG-16">
+                    <mxCell connectable="0" parent="Axt--FZCspfpAR9HEVQT-1" style="group" vertex="1">
+                        <mxGeometry height="70" width="140" x="40" y="540" as="geometry"/>
+                    </mxCell>
+                </UserObject>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-17" parent="dYNGXhZIP2jqFgBAxCcG-16" style="whiteSpace=wrap;html=1;" value="Going Between Representations" vertex="1">
+                    <mxGeometry height="60" width="120" x="20" y="10" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-18" parent="dYNGXhZIP2jqFgBAxCcG-16" style="whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="SC0V6" vertex="1">
+                    <mxGeometry height="20" width="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-19" edge="1" parent="Axt--FZCspfpAR9HEVQT-1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;flowAnimation=1;" target="dYNGXhZIP2jqFgBAxCcG-8" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="120" y="200" as="sourcePoint"/>
+                        <mxPoint x="310" y="190" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-20" edge="1" parent="Axt--FZCspfpAR9HEVQT-1" source="dYNGXhZIP2jqFgBAxCcG-8" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;flowAnimation=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dYNGXhZIP2jqFgBAxCcG-11" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="310" y="360" as="sourcePoint"/>
+                        <mxPoint x="390" y="360" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-21" edge="1" parent="Axt--FZCspfpAR9HEVQT-1" source="dYNGXhZIP2jqFgBAxCcG-11" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;flowAnimation=1;" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="290" y="340" as="sourcePoint"/>
+                        <mxPoint x="120" y="450" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="dYNGXhZIP2jqFgBAxCcG-22" edge="1" parent="Axt--FZCspfpAR9HEVQT-1" source="dYNGXhZIP2jqFgBAxCcG-14" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;flowAnimation=1;" target="dYNGXhZIP2jqFgBAxCcG-17" value="">
+                    <mxGeometry relative="1" width="80" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="190" y="530" as="sourcePoint"/>
+                        <mxPoint x="270" y="530" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
