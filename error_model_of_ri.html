@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Faraday Lecture Theatre — Interactive 3D Model</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Inter', sans-serif;
+      background-color: #0b0e14;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #viewport {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .hud-glass {
+      background: rgba(14, 18, 28, 0.78);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .hud-btn {
+      transition: all 0.16s ease;
+    }
+    .hud-btn:hover {
+      transform: translateY(-1px);
+    }
+    .hud-btn.active {
+      background: #9e1b4c;
+      color: #ffffff;
+      border-color: #e05a88;
+      box-shadow: 0 4px 14px rgba(158, 27, 76, 0.45);
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="viewport"></div>
+
+  <!-- Top Bar: Venue Badge & Scene/Prop Toggles -->
+  <div class="fixed top-4 left-4 right-4 z-10 flex flex-wrap items-start justify-between gap-3 pointer-events-none">
+    <div class="hud-glass rounded-2xl px-4 py-3 text-white shadow-2xl pointer-events-auto max-w-md">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg border-2 border-white/90 flex items-center justify-center font-bold text-sm tracking-tight bg-white/10">
+          Ri
+        </div>
+        <div>
+          <h1 class="text-sm sm:text-base font-bold tracking-tight leading-snug">The Faraday Lecture Theatre</h1>
+          <p class="text-xs text-slate-300">Royal Institution • 21 Albemarle Street, London</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="hud-glass rounded-2xl p-2 text-white shadow-2xl pointer-events-auto flex flex-wrap items-center gap-1.5">
+      <button id="btn-house-lights" class="hud-btn active px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        House Lights
+      </button>
+      <button id="btn-lecture-spot" class="hud-btn px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Lecture Spotlight
+      </button>
+      <button id="btn-stage-colors" class="hud-btn active px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Stage Color Lights
+      </button>
+      <div class="h-5 w-px bg-white/15 mx-0.5"></div>
+      <button id="btn-faraday-table" class="hud-btn active px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Faraday Table
+      </button>
+      <button id="btn-lounge-chairs" class="hud-btn px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Lounge Chairs
+      </button>
+    </div>
+  </div>
+
+  <!-- Bottom Bar: Camera Presets & OrbitControls Help -->
+  <div class="fixed bottom-4 left-4 right-4 z-10 flex flex-col items-center gap-2 pointer-events-none">
+    <div class="hud-glass rounded-2xl p-2 text-white shadow-2xl pointer-events-auto flex flex-wrap justify-center gap-1.5">
+      <button data-preset="speaker" class="cam-preset hud-btn active px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Speaker Perspective
+      </button>
+      <button data-preset="overview" class="cam-preset hud-btn px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Gallery Overview
+      </button>
+      <button data-preset="table" class="cam-preset hud-btn px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Demonstration Table
+      </button>
+      <button data-preset="pit" class="cam-preset hud-btn px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Floor Pit & Wall
+      </button>
+      <button data-preset="balcony" class="cam-preset hud-btn px-3 py-2 rounded-xl text-xs font-medium border border-white/15 bg-white/10">
+        Upper Balcony
+      </button>
+    </div>
+    <div class="text-[11px] text-slate-300 bg-black/55 backdrop-blur-md px-3.5 py-1 rounded-full border border-white/10">
+      OrbitControls: Left-drag to orbit • Right-drag / two-finger drag to pan • Scroll / pinch to zoom
+    </div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    // =========================================================================
+    // 1. BLUEPRINT-ALIGNED POLAR COORDINATE SYSTEM & TIER PARAMETERS
+    // =========================================================================
+    // Aligns with the real Faraday Lecture Theatre & seating blueprint:
+    // - Pit floor center is around (0, 0, -1.2) with a parquet & Greek-key ring.
+    // - Curved seating bowl (Rows A–H) curves around +Z (from -78 deg to +78 deg),
+    //   facing toward the pit / front wall (-Z).
+    // - Front/Demonstration Wall sits at z = -5.6 with two double-leaf exit doors
+    //   flanking the central geometric/branding panel & projection wall above.
+    // - Left & Right outer flank doors sit at the outer horseshoe edges (theta ~ ±1.22 rad)
+    //   with green EXIT signs.
+    // - Twin main diagonal/radial stairways flank the central seating block, with a
+    //   recessed central rear/lower doorway between the stair runs (never on a blue riser
+    //   and never overlapping steps).
+    const THEATRE = {
+      pitCenter: new THREE.Vector3(0, 0, -1.1),
+      thetaMin: -1.36,        // ~ -78 deg (left horseshoe flank)
+      thetaMax: 1.36,         // ~ +78 deg (right horseshoe flank)
+      r0: 4.35,               // Inner radius of front seating tier (Row A) from pitCenter
+      dr: 0.72,               // Radial depth per tier
+      numRows: 8,             // Rows A through H
+      dh: 0.25,               // Riser height per row
+      aisleAngles: [-0.44, 0.44], // Main twin radial stairways flanking central seating bank
+      aisleHalfWidth: 0.056   // Clear aisle width (~0.112 rad)
+    };
+
+    function polarFromPit(r, theta, y = 0) {
+      return new THREE.Vector3(
+        THEATRE.pitCenter.x + r * Math.sin(theta),
+        y,
+        THEATRE.pitCenter.z + r * Math.cos(theta)
+      );
+    }
+
+    function isInMainAisle(theta, pad = 0) {
+      return THEATRE.aisleAngles.some((a) => Math.abs(theta - a) <= THEATRE.aisleHalfWidth + pad);
+    }
+
+    function getTierHeightAtRadius(r) {
+      const rStart = THEATRE.r0 - 0.25;
+      const rEnd = THEATRE.r0 + THEATRE.numRows * THEATRE.dr;
+      const t = Math.max(0, Math.min(1, (r - rStart) / (rEnd - rStart)));
+      return t * (THEATRE.numRows * THEATRE.dh);
+    }
+
+    // =========================================================================
+    // 2. PROCEDURAL TEXTURES (HERRINGBONE PARQUET, GREEK KEY, VELVET, RI WALL)
+    // =========================================================================
+
+    function createHerringboneParquetTexture() {
+      const size = 2048;
+      const canvas = document.createElement('canvas');
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+
+      ctx.fillStyle = '#b4834b';
+      ctx.fillRect(0, 0, size, size);
+
+      const step = 64;
+      const length = 192;
+      const oakShades = ['#ae7c44', '#bc8a51', '#a2713b', '#c49359', '#996834'];
+
+      for (let y = -256; y < size + 256; y += step) {
+        for (let x = -256; x < size + 256; x += step) {
+          const ix = Math.floor(x / step);
+          const iy = Math.floor(y / step);
+          const parity = (ix + iy) & 1;
+
+          ctx.save();
+          ctx.translate(x + step * 0.5, y + step * 0.5);
+          ctx.rotate(parity === 0 ? Math.PI / 4 : -Math.PI / 4);
+          ctx.fillStyle = oakShades[Math.abs(ix * 7 + iy * 13) % oakShades.length];
+          ctx.fillRect(-length * 0.5, -step * 0.46, length, step * 0.92);
+          ctx.strokeStyle = 'rgba(58, 34, 12, 0.32)';
+          ctx.lineWidth = 2;
+          ctx.strokeRect(-length * 0.5, -step * 0.46, length, step * 0.92);
+          ctx.restore();
+        }
+      }
+
+      // Greek-key border ring centered around pitCenter (x=0, z=-1.1 on a 26m plane centered at z=1.2)
+      const pxPerM = size / 26;
+      const cx = size * 0.5;
+      const cy = size * (0.5 + (-1.1 - 1.2) / 26);
+      const rInner = 3.15 * pxPerM;
+      const rOuter = 3.85 * pxPerM;
+
+      ctx.save();
+      ctx.strokeStyle = '#3f2610';
+      ctx.lineWidth = 5;
+
+      [rInner, rOuter].forEach((rad) => {
+        ctx.beginPath();
+        ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+        ctx.stroke();
+      });
+
+      const frets = 44;
+      for (let i = 0; i < frets; i++) {
+        const a0 = (i / frets) * Math.PI * 2;
+        const a1 = ((i + 0.78) / frets) * Math.PI * 2;
+        const aMid = (a0 + a1) * 0.5;
+        const r1 = rInner + (rOuter - rInner) * 0.22;
+        const r2 = rInner + (rOuter - rInner) * 0.78;
+
+        ctx.beginPath();
+        ctx.moveTo(cx + Math.cos(a0) * r1, cy + Math.sin(a0) * r1);
+        ctx.lineTo(cx + Math.cos(a0) * r2, cy + Math.sin(a0) * r2);
+        ctx.lineTo(cx + Math.cos(a1) * r2, cy + Math.sin(a1) * r2);
+        ctx.lineTo(cx + Math.cos(a1) * (r1 + (r2 - r1) * 0.45), cy + Math.sin(a1) * (r1 + (r2 - r1) * 0.45));
+        ctx.lineTo(cx + Math.cos(aMid) * (r1 + (r2 - r1) * 0.45), cy + Math.sin(aMid) * (r1 + (r2 - r1) * 0.45));
+        ctx.stroke();
+      }
+      ctx.restore();
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.anisotropy = 8;
+      return tex;
+    }
+
+    function createVelvetBumpTexture() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 256;
+      canvas.height = 256;
+      const ctx = canvas.getContext('2d');
+      ctx.fillStyle = '#808080';
+      ctx.fillRect(0, 0, 256, 256);
+
+      for (let i = 0; i < 4500; i++) {
+        const v = 105 + Math.floor(Math.random() * 50);
+        ctx.fillStyle = `rgb(${v},${v},${v})`;
+        ctx.fillRect(Math.random() * 256, Math.random() * 256, 2, 2);
+      }
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      tex.repeat.set(3, 3);
+      return tex;
+    }
+
+    function createWoodGrainTexture(baseHex = '#462111', grainHex = '#260e05') {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512;
+      canvas.height = 512;
+      const ctx = canvas.getContext('2d');
+
+      ctx.fillStyle = baseHex;
+      ctx.fillRect(0, 0, 512, 512);
+
+      for (let i = 0; i < 220; i++) {
+        ctx.fillStyle = i % 2 === 0 ? grainHex : 'rgba(255, 200, 145, 0.045)';
+        ctx.fillRect(0, Math.random() * 512, 512, 1 + Math.random() * 3.5);
+      }
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.wrapS = THREE.RepeatWrapping;
+      tex.wrapT = THREE.RepeatWrapping;
+      return tex;
+    }
+
+    function createProjectionWallTexture() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 2048;
+      canvas.height = 1024;
+      const ctx = canvas.getContext('2d');
+
+      const grad = ctx.createLinearGradient(0, 0, 0, 1024);
+      grad.addColorStop(0, '#d8cebf');
+      grad.addColorStop(0.55, '#e5dcd0');
+      grad.addColorStop(1, '#cfc3b2');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, 2048, 1024);
+
+      ctx.save();
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(255, 255, 255, 0.65)';
+      ctx.shadowBlur = 14;
+
+      const bx = 540;
+      const by = 230;
+      const bSize = 165;
+      ctx.lineWidth = 11;
+      ctx.strokeRect(bx, by, bSize, bSize);
+
+      ctx.font = '700 90px Inter, sans-serif';
+      ctx.fillText('Ri', bx + 35, by + 115);
+
+      ctx.font = '600 54px Inter, sans-serif';
+      ctx.fillText('The Royal Institution', bx + 205, by + 68);
+
+      ctx.font = '400 44px Inter, sans-serif';
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.94)';
+      ctx.fillText('Science Lives Here', bx + 205, by + 132);
+      ctx.restore();
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      tex.anisotropy = 8;
+      return tex;
+    }
+
+    function createGeometricFeatureWallTexture() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 1024;
+      canvas.height = 512;
+      const ctx = canvas.getContext('2d');
+
+      ctx.fillStyle = '#c8c4be';
+      ctx.fillRect(0, 0, 1024, 512);
+
+      // Geometric red/grey/charcoal facet pattern seen between the two front doors
+      const colors = ['#9e1b4c', '#b52258', '#6b7280', '#374151', '#d1d5db'];
+      const cell = 64;
+      for (let gx = 420; gx < 960; gx += cell) {
+        for (let gy = 60; gy < 450; gy += cell) {
+          if (Math.random() > 0.35) {
+            ctx.fillStyle = colors[Math.floor(Math.random() * colors.length)];
+            ctx.beginPath();
+            ctx.moveTo(gx, gy);
+            ctx.lineTo(gx + cell, gy + cell * 0.35);
+            ctx.lineTo(gx + cell * 0.45, gy + cell);
+            ctx.closePath();
+            ctx.fill();
+          }
+        }
+      }
+
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = '#ffffff';
+      ctx.lineWidth = 5;
+      ctx.strokeRect(56, 72, 64, 64);
+      ctx.font = '700 34px Inter, sans-serif';
+      ctx.fillText('Ri', 69, 116);
+      ctx.font = '600 22px Inter, sans-serif';
+      ctx.fillText('The Royal Institution', 132, 98);
+      ctx.font = '400 18px Inter, sans-serif';
+      ctx.fillText('Science Lives Here', 132, 124);
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return tex;
+    }
+
+    function createPromptSlideTexture() {
+      const canvas = document.createElement('canvas');
+      canvas.width = 512;
+      canvas.height = 320;
+      const ctx = canvas.getContext('2d');
+
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(0, 0, 512, 320);
+
+      ctx.fillStyle = '#9e1b4c';
+      ctx.fillRect(0, 0, 512, 48);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '700 20px Inter, sans-serif';
+      ctx.fillText('FARADAY LECTURE • SPEAKER PROMPT', 20, 31);
+
+      ctx.fillStyle = '#e2e8f0';
+      ctx.fillRect(24, 68, 280, 224);
+      ctx.fillRect(320, 68, 168, 105);
+      ctx.fillRect(320, 187, 168, 105);
+
+      ctx.strokeStyle = '#1b2652';
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      for (let x = 40; x < 288; x += 4) {
+        const y = 180 + Math.sin((x - 40) * 0.055) * 52;
+        if (x === 40) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      const tex = new THREE.CanvasTexture(canvas);
+      tex.colorSpace = THREE.SRGBColorSpace;
+      return tex;
+    }
+
+    // =========================================================================
+    // 3. SCENE, RENDERER, LIGHTING & ORBIT CONTROLS
+    // =========================================================================
+
+    const container = document.getElementById('viewport');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b0e14);
+    scene.fog = new THREE.FogExp2(0x0b0e14, 0.011);
+
+    const camera = new THREE.PerspectiveCamera(
+      46,
+      window.innerWidth / window.innerHeight,
+      0.1,
+      120
+    );
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.06;
+    container.appendChild(renderer.domElement);
+
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.065;
+    controls.maxDistance = 24;
+    controls.minDistance = 2.0;
+    controls.maxPolarAngle = Math.PI * 0.495;
+
+    // Shared Materials
+    const woodTex = createWoodGrainTexture('#462111', '#260e05');
+    const darkOakTex = createWoodGrainTexture('#35170b', '#1d0a03');
+    const woodMat = new THREE.MeshStandardMaterial({ map: woodTex, roughness: 0.46, metalness: 0.05 });
+    const darkOakMat = new THREE.MeshStandardMaterial({ map: darkOakTex, roughness: 0.42, metalness: 0.08 });
+    const brassMat = new THREE.MeshStandardMaterial({ color: 0xd4af37, metalness: 0.85, roughness: 0.25 });
+    const carpetMat = new THREE.MeshStandardMaterial({ color: 0x1b2652, roughness: 0.92, metalness: 0.02 });
+    const exitSignMat = new THREE.MeshStandardMaterial({
+      color: 0x10b981,
+      emissive: 0x059669,
+      emissiveIntensity: 0.75,
+      roughness: 0.3
+    });
+
+    const velvetBump = createVelvetBumpTexture();
+    const seatMatA = new THREE.MeshStandardMaterial({
+      color: 0x9e1b4c,
+      bumpMap: velvetBump,
+      bumpScale: 0.015,
+      roughness: 0.86,
+      metalness: 0.03
+    });
+    const seatMatB = new THREE.MeshStandardMaterial({
+      color: 0xb52258,
+      bumpMap: velvetBump,
+      bumpScale: 0.015,
+      roughness: 0.85,
+      metalness: 0.03
+    });
+
+    // Lighting rig (balanced intensities so no single light over-blows)
+    const ambientLight = new THREE.AmbientLight(0xfff4e6, 0.44);
+    scene.add(ambientLight);
+
+    const hemiLight = new THREE.HemisphereLight(0xfff6e5, 0x241928, 0.5);
+    scene.add(hemiLight);
+
+    const domeLight = new THREE.PointLight(0xfff1dc, 1.2, 36);
+    domeLight.position.set(0, 9.4, 2.2);
+    domeLight.castShadow = true;
+    domeLight.shadow.mapSize.set(1024, 1024);
+    scene.add(domeLight);
+
+    const lectureSpot = new THREE.SpotLight(0xfff7e8, 1.45, 25, Math.PI / 4.2, 0.45, 1.15);
+    lectureSpot.position.set(0, 8.6, -1.6);
+    lectureSpot.target.position.set(0, 0.7, -2.5);
+    lectureSpot.castShadow = true;
+    lectureSpot.shadow.mapSize.set(1024, 1024);
+    scene.add(lectureSpot);
+    scene.add(lectureSpot.target);
+
+    const wallFillLight = new THREE.PointLight(0xffeed9, 0.6, 22);
+    wallFillLight.position.set(-4.2, 4.8, -4.2);
+    scene.add(wallFillLight);
+
+    const accentLights = [
+      [-5.5, 6.8, 4.5],
+      [5.5, 6.8, 4.5],
+      [0, 7.2, 7.5]
+    ].map(([x, y, z]) => {
+      const l = new THREE.PointLight(0xffe0b5, 0.42, 16);
+      l.position.set(x, y, z);
+      scene.add(l);
+      return l;
+    });
+
+    // Multi-color theatrical gallery spotlights (matching the real Faraday Theatre rig)
+    const colorSpotConfigs = [
+      { color: 0xffd166, pos: [0, 5.25, 7.25], target: [0, 0.9, -1.6], intensity: 2.2 },     // Center warm gold
+      { color: 0x10b981, pos: [-2.4, 5.25, 6.9], target: [-2.6, 1.1, 1.4], intensity: 2.1 },  // Inner left emerald green
+      { color: 0x3b82f6, pos: [2.4, 5.25, 6.9], target: [2.6, 1.1, 1.4], intensity: 2.1 },    // Inner right royal blue
+      { color: 0xd946ef, pos: [-5.1, 5.25, 5.4], target: [-4.6, 1.2, 0.4], intensity: 2.0 },  // Mid left magenta-violet
+      { color: 0x06b6d4, pos: [5.1, 5.25, 5.4], target: [4.6, 1.2, 0.4], intensity: 2.0 },    // Mid right cyan
+      { color: 0xf59e0b, pos: [-7.2, 5.25, 3.0], target: [-5.8, 0.9, -1.4], intensity: 1.8 }, // Outer left amber
+      { color: 0xec4899, pos: [7.2, 5.25, 3.0], target: [5.8, 0.9, -1.4], intensity: 1.8 }    // Outer right pink
+    ];
+
+    const stageColorSpots = colorSpotConfigs.map((cfg) => {
+      const spot = new THREE.SpotLight(cfg.color, cfg.intensity, 22, Math.PI / 5.2, 0.62, 1.1);
+      spot.position.set(...cfg.pos);
+      spot.target.position.set(...cfg.target);
+      scene.add(spot);
+      scene.add(spot.target);
+
+      // Visible gallery lighting bar canister + glowing colored lens
+      const fixtureGroup = new THREE.Group();
+      fixtureGroup.position.set(...cfg.pos);
+      fixtureGroup.lookAt(...cfg.target);
+
+      const housing = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.11, 0.13, 0.32, 14),
+        new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.4, metalness: 0.7 })
+      );
+      housing.rotation.x = Math.PI / 2;
+      fixtureGroup.add(housing);
+
+      const lensMat = new THREE.MeshStandardMaterial({
+        color: cfg.color,
+        emissive: cfg.color,
+        emissiveIntensity: 1.35,
+        roughness: 0.15
+      });
+      const lens = new THREE.Mesh(new THREE.CircleGeometry(0.105, 16), lensMat);
+      lens.position.z = 0.165;
+      fixtureGroup.add(lens);
+
+      scene.add(fixtureGroup);
+      return { spot, lensMat, baseIntensity: cfg.intensity };
+    });
+
+    // =========================================================================
+    // 4. REUSABLE DOUBLE-DOOR BUILDER (GENUINE RECESSED DOORS & EXIT SIGN)
+    // =========================================================================
+
+    function createRecessedDoubleDoor({ width = 1.28, height = 2.15, depth = 0.28, facePit = true }) {
+      const group = new THREE.Group();
+      const jambThick = 0.14;
+
+      // Left & right jambs
+      [-width * 0.5 - jambThick * 0.5, width * 0.5 + jambThick * 0.5].forEach((jx) => {
+        const jamb = new THREE.Mesh(
+          new THREE.BoxGeometry(jambThick, height + 0.14, depth),
+          woodMat
+        );
+        jamb.position.set(jx, (height + 0.14) * 0.5, 0);
+        jamb.castShadow = true;
+        jamb.receiveShadow = true;
+        group.add(jamb);
+      });
+
+      // Header lintel
+      const lintelY = height + 0.07;
+      const lintel = new THREE.Mesh(
+        new THREE.BoxGeometry(width + jambThick * 2, 0.16, depth + 0.04),
+        woodMat
+      );
+      lintel.position.set(0, lintelY, 0);
+      lintel.castShadow = true;
+      group.add(lintel);
+
+      // Backing panel behind door leaves (in +Z local space)
+      const backPanel = new THREE.Mesh(
+        new THREE.BoxGeometry(width + 0.04, height + 0.04, 0.08),
+        darkOakMat
+      );
+      backPanel.position.set(0, height * 0.5, depth * 0.42);
+      group.add(backPanel);
+
+      // Twin dark-oak double door leaves, recessed slightly in front of backing panel
+      const leafW = width * 0.49;
+      const frontSignZ = facePit ? -(depth * 0.5 + 0.03) : (depth * 0.5 + 0.03);
+      const leafFrontZ = facePit ? -0.025 : 0.025;
+
+      [-leafW * 0.52, leafW * 0.52].forEach((lx) => {
+        const leaf = new THREE.Mesh(
+          new THREE.BoxGeometry(leafW, height - 0.02, 0.06),
+          darkOakMat
+        );
+        leaf.position.set(lx, height * 0.5, 0.03);
+        leaf.castShadow = true;
+        group.add(leaf);
+
+        const inset = new THREE.Mesh(
+          new THREE.BoxGeometry(leafW * 0.68, height * 0.65, 0.02),
+          woodMat
+        );
+        inset.position.set(lx, height * 0.52, leafFrontZ + 0.015);
+        group.add(inset);
+
+        const handle = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.015, 0.015, 0.38, 10),
+          brassMat
+        );
+        handle.position.set(
+          lx + (lx < 0 ? leafW * 0.34 : -leafW * 0.34),
+          1.02,
+          leafFrontZ + (facePit ? -0.015 : 0.025)
+        );
+        group.add(handle);
+      });
+
+      // Green EXIT sign on header lintel
+      const exitSign = new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.14, 0.035), exitSignMat);
+      exitSign.position.set(0, lintelY, frontSignZ);
+      group.add(exitSign);
+
+      return group;
+    }
+
+    // =========================================================================
+    // 5. PARQUET PIT FLOOR, FRONT WALL (WITH TWIN DOORS) & OUTER FLANK DOORS
+    // =========================================================================
+
+    function buildFloorAndFrontWall() {
+      const parquetTex = createHerringboneParquetTexture();
+      const floorMat = new THREE.MeshStandardMaterial({
+        map: parquetTex,
+        roughness: 0.44,
+        metalness: 0.05
+      });
+      const floor = new THREE.Mesh(new THREE.PlaneGeometry(26, 26), floorMat);
+      floor.rotation.x = -Math.PI / 2;
+      floor.position.set(0, 0, 1.2);
+      floor.receiveShadow = true;
+      scene.add(floor);
+
+      // Front/Demonstration wall at z = -5.8 facing into the pit (+Z)
+      const frontZ = -5.8;
+      const projTex = createProjectionWallTexture();
+      const projMat = new THREE.MeshStandardMaterial({
+        map: projTex,
+        emissiveMap: projTex,
+        emissive: new THREE.Color(0xffffff),
+        emissiveIntensity: 0.14,
+        roughness: 0.78
+      });
+
+      // Upper projection wall with "Ri — The Royal Institution / Science Lives Here"
+      const upperWall = new THREE.Mesh(new THREE.BoxGeometry(21.6, 6.6, 0.36), projMat);
+      upperWall.position.set(0, 6.2, frontZ);
+      upperWall.receiveShadow = true;
+      scene.add(upperWall);
+
+      // Continuous timber header beam along front wall around y = 2.75
+      const headerBeam = new THREE.Mesh(new THREE.BoxGeometry(21.6, 0.48, 0.48), woodMat);
+      headerBeam.position.set(0, 2.72, frontZ + 0.06);
+      headerBeam.castShadow = true;
+      scene.add(headerBeam);
+
+      // Lower wall segments flanking the two front double doors & central geometric panel
+      // Doors sit at x = -2.35 and x = +2.35; geometric feature panel sits between them at x = 0.
+      const lowerWallMat = new THREE.MeshStandardMaterial({ color: 0xd8ccb8, roughness: 0.82 });
+      const leftOuterLower = new THREE.Mesh(new THREE.BoxGeometry(7.6, 2.5, 0.36), lowerWallMat);
+      leftOuterLower.position.set(-6.9, 1.25, frontZ);
+      leftOuterLower.receiveShadow = true;
+      scene.add(leftOuterLower);
+
+      const rightOuterLower = new THREE.Mesh(new THREE.BoxGeometry(7.6, 2.5, 0.36), lowerWallMat);
+      rightOuterLower.position.set(6.9, 1.25, frontZ);
+      rightOuterLower.receiveShadow = true;
+      scene.add(rightOuterLower);
+
+      // Central geometric/branding feature panel between the two front double doors
+      const geoTex = createGeometricFeatureWallTexture();
+      const centerFeature = new THREE.Mesh(
+        new THREE.BoxGeometry(3.1, 2.38, 0.16),
+        new THREE.MeshStandardMaterial({ map: geoTex, roughness: 0.75 })
+      );
+      centerFeature.position.set(0, 1.19, frontZ + 0.08);
+      centerFeature.receiveShadow = true;
+      scene.add(centerFeature);
+
+      // Two double-leaf exit doors on the front wall (matching the blueprint's bottom twin doors)
+      [-2.35, 2.35].forEach((dx) => {
+        const door = createRecessedDoubleDoor({ width: 1.26, height: 2.25, depth: 0.28, facePit: false });
+        door.position.set(dx, 0, frontZ + 0.06);
+        // Rotate so local +Z points toward +Z (into pit), and frontSignZ is on the pit side
+        door.rotation.y = 0;
+        scene.add(door);
+      });
+
+      // Side perimeter walls & outward-flank exit doors (matching left/right doors on blueprint)
+      [-10.4, 10.4].forEach((xPos, idx) => {
+        const sWall = new THREE.Mesh(new THREE.BoxGeometry(0.36, 9.6, 7.8), lowerWallMat);
+        sWall.position.set(xPos, 4.8, -1.9);
+        sWall.receiveShadow = true;
+        scene.add(sWall);
+
+        const sHeader = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.44, 7.8), woodMat);
+        sHeader.position.set(xPos, 2.72, -1.9);
+        scene.add(sHeader);
+
+        // Side double door flush against perimeter wall near pit edge
+        const sideDoor = createRecessedDoubleDoor({ width: 1.24, height: 2.22, depth: 0.28, facePit: true });
+        sideDoor.position.set(xPos + (idx === 0 ? 0.18 : -0.18), 0, -2.4);
+        sideDoor.rotation.y = idx === 0 ? Math.PI / 2 : -Math.PI / 2;
+        scene.add(sideDoor);
+
+        // Outer horseshoe flank door with green EXIT sign at theta = ±1.18 rad
+        const flankTheta = idx === 0 ? -1.18 : 1.18;
+        const flankPos = polarFromPit(THEATRE.r0 + THEATRE.numRows * THEATRE.dr + 0.25, flankTheta, 1.25);
+        const flankDoor = createRecessedDoubleDoor({ width: 1.18, height: 2.05, depth: 0.26, facePit: true });
+        flankDoor.position.copy(flankPos);
+        flankDoor.rotation.y = flankTheta + Math.PI;
+        scene.add(flankDoor);
+      });
+    }
+
+    // =========================================================================
+    // 6. UNIFIED SEATING TIERS (ROWS A-H), STAIRS, HANDRAILS & REAR DOOR
+    // =========================================================================
+
+    function buildTieredBowlAndStairs() {
+      const { thetaMin, thetaMax, r0, dr, numRows, dh } = THEATRE;
+      const arcSteps = 84;
+      const dTheta = (thetaMax - thetaMin) / arcSteps;
+
+      for (let rIdx = 0; rIdx < numRows; rIdx++) {
+        const rInner = r0 + rIdx * dr;
+        const rOuter = rInner + dr;
+        const rMid = (rInner + rOuter) * 0.5;
+        const yTop = (rIdx + 1) * dh;
+
+        for (let s = 0; s < arcSteps; s++) {
+          const t0 = thetaMin + s * dTheta;
+          const t1 = t0 + dTheta;
+          const tMid = (t0 + t1) * 0.5;
+
+          // Skip main twin radial aisles; keep center block & outer wings intact
+          if (isInMainAisle(tMid, 0.012)) continue;
+
+          const segWidth = rOuter * (t1 - t0) * 1.035;
+          const wedge = new THREE.Mesh(
+            new THREE.BoxGeometry(segWidth, yTop, dr + 0.02),
+            carpetMat
+          );
+          wedge.position.copy(polarFromPit(rMid, tMid, yTop * 0.5));
+          wedge.rotation.y = tMid;
+          wedge.castShadow = true;
+          wedge.receiveShadow = true;
+          scene.add(wedge);
+
+          // Front modesty panel on Row A
+          if (rIdx === 0) {
+            const panel = new THREE.Mesh(new THREE.BoxGeometry(segWidth, 0.78, 0.07), woodMat);
+            panel.position.copy(polarFromPit(rInner + 0.05, tMid, 0.39));
+            panel.rotation.y = tMid;
+            panel.castShadow = true;
+            scene.add(panel);
+          }
+        }
+
+        // Slim crimson-magenta velvet seats along back portion of each tier (clear front legroom strip)
+        const seatRadius = rInner + dr * 0.64;
+        const seatArcSpan = thetaMax - thetaMin;
+        const approxSeats = Math.floor((seatRadius * seatArcSpan) / 0.53);
+
+        for (let i = 0; i <= approxSeats; i++) {
+          const theta = thetaMin + (i / approxSeats) * seatArcSpan;
+          if (isInMainAisle(theta, 0.028)) continue;
+
+          // Leave wheelchair space (`♿`) gaps in front Row A on either side of center
+          const isWheelchairGap = rIdx === 0 && Math.abs(Math.abs(theta) - 0.19) < 0.065;
+          if (isWheelchairGap) continue;
+
+          const sMat = (rIdx + i) % 2 === 0 ? seatMatA : seatMatB;
+          const seat = createAuditoriumSeat(sMat, darkOakMat);
+          seat.position.copy(polarFromPit(seatRadius, theta, yTop));
+          seat.rotation.y = theta + Math.PI;
+          scene.add(seat);
+        }
+      }
+
+      // Twin main radial stair flights flanking the central seating block
+      THEATRE.aisleAngles.forEach((aisleTheta) => {
+        buildRadialStairFlight(aisleTheta, numRows);
+      });
+
+      // Recessed rear-center doorway at theta = 0 behind the upper central tier,
+      // seated cleanly on a dedicated landing platform (never overlapping steps or risers)
+      const rearDoorPos = polarFromPit(r0 + numRows * dr - 0.15, 0, numRows * dh);
+      const rearDoor = createRecessedDoubleDoor({ width: 1.24, height: 2.08, depth: 0.28, facePit: true });
+      rearDoor.position.copy(rearDoorPos);
+      rearDoor.rotation.y = Math.PI;
+
+      // Overhead speaker prompt monitor mounted cleanly above the rear doorway lintel
+      const monitorGroup = new THREE.Group();
+      monitorGroup.position.set(0, 2.48, -0.04);
+      monitorGroup.rotation.x = 0.2;
+
+      const bezel = new THREE.Mesh(
+        new THREE.BoxGeometry(0.76, 0.44, 0.055),
+        new THREE.MeshStandardMaterial({ color: 0x111827, roughness: 0.38, metalness: 0.2 })
+      );
+      monitorGroup.add(bezel);
+
+      const screen = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.69, 0.38),
+        new THREE.MeshBasicMaterial({ map: createPromptSlideTexture() })
+      );
+      screen.position.set(0, 0, -0.03);
+      screen.rotation.y = Math.PI;
+      monitorGroup.add(screen);
+
+      rearDoor.add(monitorGroup);
+      scene.add(rearDoor);
+    }
+
+    function createAuditoriumSeat(velvetMat, frameMat) {
+      const seatGroup = new THREE.Group();
+
+      const cushion = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.085, 0.36), velvetMat);
+      cushion.position.set(0, 0.38, 0.04);
+      cushion.castShadow = true;
+      cushion.receiveShadow = true;
+      seatGroup.add(cushion);
+
+      const backrest = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.42, 0.08), velvetMat);
+      backrest.position.set(0, 0.62, -0.13);
+      backrest.rotation.x = -0.12;
+      backrest.castShadow = true;
+      seatGroup.add(backrest);
+
+      const backShell = new THREE.Mesh(new THREE.BoxGeometry(0.47, 0.43, 0.03), frameMat);
+      backShell.position.set(0, 0.62, -0.175);
+      backShell.rotation.x = -0.12;
+      seatGroup.add(backShell);
+
+      [-0.245, 0.245].forEach((ax) => {
+        const standard = new THREE.Mesh(new THREE.BoxGeometry(0.035, 0.46, 0.30), frameMat);
+        standard.position.set(ax, 0.23, 0.01);
+        standard.castShadow = true;
+        seatGroup.add(standard);
+
+        const armrest = new THREE.Mesh(new THREE.BoxGeometry(0.046, 0.034, 0.32), frameMat);
+        armrest.position.set(ax, 0.48, 0.02);
+        seatGroup.add(armrest);
+      });
+
+      return seatGroup;
+    }
+
+    function buildRadialStairFlight(aisleTheta, flightRows) {
+      const { r0, dr, dh, aisleHalfWidth } = THEATRE;
+      const stairWidth = (r0 + dr) * (aisleHalfWidth * 1.85);
+      const totalSteps = flightRows * 2;
+      const rStart = r0 - 0.25;
+      const rEnd = r0 + flightRows * dr;
+      const yEnd = flightRows * dh;
+      const stepRun = (rEnd - rStart) / totalSteps;
+      const stepRise = yEnd / totalSteps;
+
+      for (let i = 0; i < totalSteps; i++) {
+        const rStep = rStart + (i + 0.5) * stepRun;
+        const yTop = (i + 1) * stepRise;
+
+        const riser = new THREE.Mesh(
+          new THREE.BoxGeometry(stairWidth, yTop, stepRun + 0.02),
+          carpetMat
+        );
+        riser.position.copy(polarFromPit(rStep, aisleTheta, yTop * 0.5));
+        riser.rotation.y = aisleTheta;
+        riser.castShadow = true;
+        riser.receiveShadow = true;
+        scene.add(riser);
+
+        const nosing = new THREE.Mesh(
+          new THREE.BoxGeometry(stairWidth * 0.98, 0.02, 0.035),
+          brassMat
+        );
+        nosing.position.copy(polarFromPit(rStep - stepRun * 0.45, aisleTheta, yTop + 0.008));
+        nosing.rotation.y = aisleTheta;
+        scene.add(nosing);
+      }
+
+      // Slope-matched brass handrails along both inner edges of the stair flight
+      const railLateralOffset = stairWidth * 0.44;
+      const railHeightAboveStep = 0.85;
+
+      [-1, 1].forEach((sideSign) => {
+        const perpX = Math.cos(aisleTheta) * sideSign * railLateralOffset;
+        const perpZ = -Math.sin(aisleTheta) * sideSign * railLateralOffset;
+
+        const rRailStart = rStart + 0.08;
+        const rRailEnd = rEnd - 0.08;
+        const yRailStart = getTierHeightAtRadius(rRailStart) + railHeightAboveStep;
+        const yRailEnd = getTierHeightAtRadius(rRailEnd) + railHeightAboveStep;
+
+        const pStart = polarFromPit(rRailStart, aisleTheta, yRailStart).add(
+          new THREE.Vector3(perpX, 0, perpZ)
+        );
+        const pEnd = polarFromPit(rRailEnd, aisleTheta, yRailEnd).add(
+          new THREE.Vector3(perpX, 0, perpZ)
+        );
+
+        const spanVec = new THREE.Vector3().subVectors(pEnd, pStart);
+        const railMesh = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.018, 0.018, spanVec.length(), 12),
+          brassMat
+        );
+        railMesh.position.copy(pStart).addScaledVector(spanVec, 0.5);
+        railMesh.quaternion.setFromUnitVectors(
+          new THREE.Vector3(0, 1, 0),
+          spanVec.clone().normalize()
+        );
+        railMesh.castShadow = true;
+        scene.add(railMesh);
+
+        [pStart, pEnd].forEach((endPt) => {
+          const cap = new THREE.Mesh(new THREE.SphereGeometry(0.022, 10, 10), brassMat);
+          cap.position.copy(endPt);
+          scene.add(cap);
+        });
+
+        const balusterCount = Math.max(3, Math.floor(flightRows * 1.2));
+        for (let b = 0; b < balusterCount; b++) {
+          const frac = b / (balusterCount - 1);
+          const rBal = rRailStart + frac * (rRailEnd - rRailStart);
+          const yStepAtBal = getTierHeightAtRadius(rBal);
+          const yRailAtBal = yRailStart + frac * (yRailEnd - yRailStart);
+          const postH = Math.max(0.25, yRailAtBal - yStepAtBal);
+
+          const post = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.012, 0.012, postH, 8),
+            brassMat
+          );
+          const bPos = polarFromPit(rBal, aisleTheta, yStepAtBal + postH * 0.5).add(
+            new THREE.Vector3(perpX, 0, perpZ)
+          );
+          post.position.copy(bPos);
+          post.castShadow = true;
+          scene.add(post);
+
+          const collar = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.022, 0.025, 0.02, 8),
+            darkOakMat
+          );
+          collar.position.set(bPos.x, yStepAtBal + 0.01, bPos.z);
+          scene.add(collar);
+        }
+      });
+    }
+
+    // =========================================================================
+    // 7. UPPER GALLERY BALCONY, DRUM DOORS & CLASSICAL CEILING DOME
+    // =========================================================================
+
+    function buildUpperGalleryAndDome() {
+      const { thetaMin, thetaMax } = THEATRE;
+      const galleryRadius = 8.4;
+      const drumRadius = 10.8;
+      const galleryY = 4.55;
+      const segments = 64;
+      const dTheta = (thetaMax - thetaMin) / segments;
+
+      const acousticPanelMat = new THREE.MeshStandardMaterial({ color: 0x8b7e3c, roughness: 0.86 });
+      const gallerySeatMat = new THREE.MeshStandardMaterial({
+        color: 0x9e1b4c,
+        bumpMap: velvetBump,
+        bumpScale: 0.012,
+        roughness: 0.86
+      });
+
+      for (let s = 0; s < segments; s++) {
+        const t0 = thetaMin + s * dTheta;
+        const t1 = t0 + dTheta;
+        const tMid = (t0 + t1) * 0.5;
+
+        const deckW = drumRadius * (t1 - t0) * 1.04;
+        const deckD = drumRadius - galleryRadius;
+        const rDeck = (galleryRadius + drumRadius) * 0.5;
+
+        const deck = new THREE.Mesh(new THREE.BoxGeometry(deckW, 0.36, deckD), woodMat);
+        deck.position.copy(polarFromPit(rDeck, tMid, galleryY));
+        deck.rotation.y = tMid;
+        deck.castShadow = true;
+        deck.receiveShadow = true;
+        scene.add(deck);
+
+        const fasciaW = galleryRadius * (t1 - t0) * 1.05;
+        const fascia = new THREE.Mesh(new THREE.BoxGeometry(fasciaW, 0.48, 0.22), darkOakMat);
+        fascia.position.copy(polarFromPit(galleryRadius, tMid, galleryY + 0.26));
+        fascia.rotation.y = tMid;
+        scene.add(fascia);
+
+        const rail = new THREE.Mesh(new THREE.BoxGeometry(fasciaW, 0.07, 0.12), darkOakMat);
+        rail.position.copy(polarFromPit(galleryRadius, tMid, galleryY + 0.96));
+        rail.rotation.y = tMid;
+        scene.add(rail);
+
+        const baluster = new THREE.Mesh(new THREE.CylinderGeometry(0.018, 0.018, 0.46, 8), brassMat);
+        baluster.position.copy(polarFromPit(galleryRadius, tMid, galleryY + 0.72));
+        scene.add(baluster);
+
+        const drumWall = new THREE.Mesh(
+          new THREE.BoxGeometry(drumRadius * (t1 - t0) * 1.04, 9.6, 0.28),
+          acousticPanelMat
+        );
+        drumWall.position.copy(polarFromPit(drumRadius, tMid, 4.8));
+        drumWall.rotation.y = tMid;
+        drumWall.receiveShadow = true;
+        scene.add(drumWall);
+
+        if (s % 2 === 0) {
+          const pilaster = new THREE.Mesh(new THREE.BoxGeometry(0.24, 9.6, 0.38), darkOakMat);
+          pilaster.position.copy(polarFromPit(drumRadius - 0.04, t0, 4.8));
+          pilaster.rotation.y = t0;
+          scene.add(pilaster);
+        }
+
+        if (s % 2 === 0) {
+          [galleryRadius + 0.78, galleryRadius + 1.56].forEach((gr, idx) => {
+            const gSeat = createAuditoriumSeat(gallerySeatMat, darkOakMat);
+            gSeat.position.copy(polarFromPit(gr, tMid, galleryY + 0.18 + idx * 0.34));
+            gSeat.rotation.y = tMid + Math.PI;
+            scene.add(gSeat);
+          });
+        }
+      }
+
+      // Upper gallery double doors in drum
+      [-0.65, 0, 0.65].forEach((dThetaDoor) => {
+        const doorUnit = createRecessedDoubleDoor({ width: 1.22, height: 2.06, depth: 0.24, facePit: true });
+        doorUnit.position.copy(polarFromPit(drumRadius - 0.16, dThetaDoor, galleryY + 0.18));
+        doorUnit.rotation.y = dThetaDoor + Math.PI;
+        scene.add(doorUnit);
+      });
+
+      const ceilingMat = new THREE.MeshStandardMaterial({ color: 0xe4dacb, roughness: 0.78 });
+      const domeGlassMat = new THREE.MeshStandardMaterial({
+        color: 0xe0f2fe,
+        emissive: 0xfff2d6,
+        emissiveIntensity: 0.28,
+        roughness: 0.22,
+        transparent: true,
+        opacity: 0.85
+      });
+
+      const ceilingSlab = new THREE.Mesh(new THREE.CylinderGeometry(11.8, 11.8, 0.3, 48), ceilingMat);
+      ceilingSlab.position.set(0, 9.75, 0.8);
+      scene.add(ceilingSlab);
+
+      const lanternCap = new THREE.Mesh(
+        new THREE.SphereGeometry(4.0, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.45),
+        domeGlassMat
+      );
+      lanternCap.position.set(0, 9.85, 1.4);
+      lanternCap.material.side = THREE.DoubleSide;
+      scene.add(lanternCap);
+    }
+
+    // =========================================================================
+    // 8. GROUNDED PROPS AT y = 0: FARADAY DEMONSTRATION TABLE & LOUNGE CHAIRS
+    // =========================================================================
+
+    function buildFaradayDemonstrationTable() {
+      const group = new THREE.Group();
+      // Grounded on parquet pit floor at y = 0, facing audience (+Z) with curved cutout toward speaker (-Z)
+      group.position.set(0, 0, -2.55);
+
+      const halfW = 1.76;
+      const frontZ = 0.72;
+      const backZ = -0.76;
+      const cutoutR = 0.72;
+
+      const shape = new THREE.Shape();
+      shape.moveTo(-halfW, frontZ);
+      shape.lineTo(halfW, frontZ);
+      shape.lineTo(halfW, backZ);
+      shape.lineTo(cutoutR, backZ);
+      shape.absarc(0, backZ, cutoutR, 0, Math.PI, false);
+      shape.lineTo(-halfW, backZ);
+      shape.closePath();
+
+      const plinthGeo = new THREE.ExtrudeGeometry(shape, {
+        depth: 0.08,
+        bevelEnabled: true,
+        bevelSegments: 2,
+        steps: 1,
+        bevelSize: 0.025,
+        bevelThickness: 0.015
+      });
+      plinthGeo.rotateX(Math.PI / 2);
+      const plinth = new THREE.Mesh(plinthGeo, darkOakMat);
+      plinth.position.y = 0.08;
+      plinth.castShadow = true;
+      plinth.receiveShadow = true;
+      group.add(plinth);
+
+      const bodyGeo = new THREE.ExtrudeGeometry(shape, {
+        depth: 0.84,
+        bevelEnabled: true,
+        bevelSegments: 2,
+        steps: 1,
+        bevelSize: 0.015,
+        bevelThickness: 0.015
+      });
+      bodyGeo.rotateX(Math.PI / 2);
+      const body = new THREE.Mesh(bodyGeo, woodMat);
+      body.position.y = 0.91;
+      body.castShadow = true;
+      body.receiveShadow = true;
+      group.add(body);
+
+      const topGeo = new THREE.ExtrudeGeometry(shape, {
+        depth: 0.06,
+        bevelEnabled: true,
+        bevelSegments: 3,
+        steps: 1,
+        bevelSize: 0.045,
+        bevelThickness: 0.015
+      });
+      topGeo.rotateX(Math.PI / 2);
+      const top = new THREE.Mesh(topGeo, woodMat);
+      top.position.y = 0.97;
+      top.castShadow = true;
+      top.receiveShadow = true;
+      group.add(top);
+
+      [-1.12, 0, 1.12].forEach((px) => {
+        const frame = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.56, 0.035), darkOakMat);
+        frame.position.set(px, 0.50, frontZ + 0.02);
+        group.add(frame);
+
+        const inner = new THREE.Mesh(new THREE.BoxGeometry(0.74, 0.42, 0.045), woodMat);
+        inner.position.set(px, 0.50, frontZ + 0.025);
+        group.add(inner);
+      });
+
+      const surfaceY = 0.985;
+
+      const laptop = new THREE.Group();
+      laptop.position.set(0.42, surfaceY, 0.22);
+      laptop.rotation.y = -0.32;
+      const silverMat = new THREE.MeshStandardMaterial({ color: 0xd1d5db, metalness: 0.8, roughness: 0.25 });
+      const base = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.014, 0.24), silverMat);
+      laptop.add(base);
+
+      const lid = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.23, 0.012), silverMat);
+      lid.position.set(0, 0.115, 0.115);
+      lid.rotation.x = -0.22;
+      laptop.add(lid);
+
+      const disp = new THREE.Mesh(
+        new THREE.PlaneGeometry(0.32, 0.20),
+        new THREE.MeshBasicMaterial({ map: createPromptSlideTexture() })
+      );
+      disp.position.set(0, 0.115, 0.107);
+      disp.rotation.y = Math.PI;
+      disp.rotation.x = 0.22;
+      laptop.add(disp);
+      group.add(laptop);
+
+      const notes = new THREE.Mesh(
+        new THREE.BoxGeometry(0.24, 0.008, 0.30),
+        new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.85 })
+      );
+      notes.position.set(-0.42, surfaceY + 0.004, 0.26);
+      notes.rotation.y = 0.2;
+      group.add(notes);
+
+      const clicker = new THREE.Mesh(
+        new THREE.BoxGeometry(0.042, 0.018, 0.12),
+        new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.4 })
+      );
+      clicker.position.set(-0.38, surfaceY + 0.016, 0.25);
+      clicker.rotation.y = -0.35;
+      group.add(clicker);
+
+      const glassMat = new THREE.MeshStandardMaterial({
+        color: 0xe0f2fe,
+        transparent: true,
+        opacity: 0.55,
+        roughness: 0.1
+      });
+      const carafe = new THREE.Mesh(new THREE.CylinderGeometry(0.042, 0.062, 0.23, 16), glassMat);
+      carafe.position.set(1.2, surfaceY + 0.115, -0.14);
+      group.add(carafe);
+
+      [
+        [1.08, -0.26],
+        [1.30, -0.24]
+      ].forEach(([gx, gz]) => {
+        const cup = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.026, 0.09, 14), glassMat);
+        cup.position.set(gx, surfaceY + 0.045, gz);
+        group.add(cup);
+      });
+
+      return group;
+    }
+
+    function buildLoungeChairsAndTable() {
+      const group = new THREE.Group();
+      group.position.set(-2.3, 0, -3.2);
+
+      const whiteShell = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.3 });
+      const legMat = new THREE.MeshStandardMaterial({ color: 0x9a6b3e, roughness: 0.5 });
+
+      const makeChair = (x, z, rotY) => {
+        const c = new THREE.Group();
+        c.position.set(x, 0, z);
+        c.rotation.y = rotY;
+
+        const seat = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.075, 0.5), whiteShell);
+        seat.position.y = 0.43;
+        seat.castShadow = true;
+        c.add(seat);
+
+        const back = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.44, 0.075), whiteShell);
+        back.position.set(0, 0.65, -0.21);
+        back.rotation.x = -0.18;
+        back.castShadow = true;
+        c.add(back);
+
+        [
+          [-0.21, -0.19, -0.14, 0.14],
+          [0.21, -0.19, 0.14, 0.14],
+          [-0.21, 0.19, -0.14, -0.14],
+          [0.21, 0.19, 0.14, -0.14]
+        ].forEach(([lx, lz, rz, rx]) => {
+          const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.013, 0.45, 8), legMat);
+          leg.position.set(lx, 0.215, lz);
+          leg.rotation.set(rx, 0, rz);
+          leg.castShadow = true;
+          c.add(leg);
+        });
+
+        return c;
+      };
+
+      group.add(makeChair(-0.42, 0.32, 0.65));
+      group.add(makeChair(0.26, -0.52, 2.25));
+
+      const top = new THREE.Mesh(new THREE.CylinderGeometry(0.30, 0.30, 0.028, 24), whiteShell);
+      top.position.set(0.32, 0.50, 0.22);
+      top.castShadow = true;
+      group.add(top);
+
+      for (let i = 0; i < 3; i++) {
+        const ang = (i / 3) * Math.PI * 2;
+        const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.012, 0.50, 8), legMat);
+        leg.position.set(0.32 + Math.cos(ang) * 0.15, 0.25, 0.22 + Math.sin(ang) * 0.15);
+        leg.rotation.set(Math.sin(ang) * 0.14, 0, -Math.cos(ang) * 0.14);
+        group.add(leg);
+      }
+
+      return group;
+    }
+
+    // Assemble theatre
+    buildFloorAndFrontWall();
+    buildTieredBowlAndStairs();
+    buildUpperGalleryAndDome();
+
+    const faradayTable = buildFaradayDemonstrationTable();
+    scene.add(faradayTable);
+
+    const loungeChairs = buildLoungeChairsAndTable();
+    loungeChairs.visible = false;
+    scene.add(loungeChairs);
+
+    // =========================================================================
+    // 9. CAMERA PRESETS, SMOOTH TRANSITIONS & UI CONTROLS
+    // =========================================================================
+
+    const PRESETS = {
+      speaker: {
+        pos: new THREE.Vector3(0, 1.72, -3.35),
+        target: new THREE.Vector3(0, 1.25, 3.6)
+      },
+      overview: {
+        pos: new THREE.Vector3(-8.8, 6.4, -5.8),
+        target: new THREE.Vector3(0, 2.0, 2.2)
+      },
+      table: {
+        pos: new THREE.Vector3(2.2, 2.0, -4.8),
+        target: new THREE.Vector3(0, 0.75, -2.4)
+      },
+      pit: {
+        pos: new THREE.Vector3(4.5, 2.7, -4.9),
+        target: new THREE.Vector3(-0.4, 1.3, -1.2)
+      },
+      balcony: {
+        pos: new THREE.Vector3(-7.4, 7.6, -4.4),
+        target: new THREE.Vector3(0, 3.0, 2.8)
+      }
+    };
+
+    let desiredPos = PRESETS.speaker.pos.clone();
+    let desiredTarget = PRESETS.speaker.target.clone();
+    let transitioning = true;
+
+    camera.position.copy(desiredPos);
+    controls.target.copy(desiredTarget);
+    controls.update();
+
+    controls.addEventListener('start', () => {
+      transitioning = false;
+    });
+
+    document.querySelectorAll('.cam-preset').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cam-preset').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const p = PRESETS[btn.dataset.preset];
+        if (p) {
+          desiredPos.copy(p.pos);
+          desiredTarget.copy(p.target);
+          transitioning = true;
+        }
+      });
+    });
+
+    const btnHouse = document.getElementById('btn-house-lights');
+    const btnSpot = document.getElementById('btn-lecture-spot');
+    const btnStageColors = document.getElementById('btn-stage-colors');
+    let stageColorsEnabled = true;
+
+    function updateStageColorLights() {
+      const mult = btnSpot.classList.contains('active') ? 1.35 : 0.85;
+      stageColorSpots.forEach(({ spot, lensMat, baseIntensity }) => {
+        spot.intensity = stageColorsEnabled ? baseIntensity * mult : 0;
+        lensMat.emissiveIntensity = stageColorsEnabled ? (btnSpot.classList.contains('active') ? 1.8 : 1.25) : 0.05;
+      });
+    }
+
+    btnHouse.addEventListener('click', () => {
+      btnHouse.classList.add('active');
+      btnSpot.classList.remove('active');
+      ambientLight.intensity = 0.44;
+      hemiLight.intensity = 0.5;
+      domeLight.intensity = 1.2;
+      lectureSpot.intensity = 1.45;
+      wallFillLight.intensity = 0.6;
+      accentLights.forEach((l) => (l.intensity = 0.42));
+      updateStageColorLights();
+    });
+
+    btnSpot.addEventListener('click', () => {
+      btnSpot.classList.add('active');
+      btnHouse.classList.remove('active');
+      ambientLight.intensity = 0.14;
+      hemiLight.intensity = 0.16;
+      domeLight.intensity = 0.22;
+      lectureSpot.intensity = 2.8;
+      wallFillLight.intensity = 0.22;
+      accentLights.forEach((l) => (l.intensity = 0.1));
+      updateStageColorLights();
+    });
+
+    btnStageColors.addEventListener('click', () => {
+      stageColorsEnabled = !stageColorsEnabled;
+      btnStageColors.classList.toggle('active', stageColorsEnabled);
+      updateStageColorLights();
+    });
+
+    updateStageColorLights();
+
+    const btnTable = document.getElementById('btn-faraday-table');
+    const btnChairs = document.getElementById('btn-lounge-chairs');
+
+    btnTable.addEventListener('click', () => {
+      faradayTable.visible = !faradayTable.visible;
+      btnTable.classList.toggle('active', faradayTable.visible);
+    });
+
+    btnChairs.addEventListener('click', () => {
+      loungeChairs.visible = !loungeChairs.visible;
+      btnChairs.classList.toggle('active', loungeChairs.visible);
+    });
+
+    window.addEventListener('resize', () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    function animate() {
+      requestAnimationFrame(animate);
+
+      if (transitioning) {
+        camera.position.lerp(desiredPos, 0.08);
+        controls.target.lerp(desiredTarget, 0.08);
+        if (
+          camera.position.distanceTo(desiredPos) < 0.02 &&
+          controls.target.distanceTo(desiredTarget) < 0.02
+        ) {
+          transitioning = false;
+        }
+      }
+
+      controls.update();
+      if (camera.position.y < 0.35) {
+        camera.position.y = 0.35;
+      }
+
+      renderer.render(scene, camera);
+    }
+
+    animate();
+  </script>
+</body>
+</html>
