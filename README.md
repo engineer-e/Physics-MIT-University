@@ -15,7 +15,7 @@ Here is a logically ordered sequence, progressing from foundational mechanics to
 
 Phase 1: Classical Mechanics
 
-1. &#x2B1C; [8.01.1x Mechanics – Kinematics and Dynamics](https://engineer-e.github.io/Physics-MIT-University/8.01.1x.%20Mechanics%20-%20Kinematics%20and%20Dynamics/outline.html)
+1. &#x2B1C; [8.01.1x Mechanics – Kinematics and Dynamics]https://engineer-e.github.io/Physics-MIT-University/8.01.1x.%20Mechanics%20-%20Kinematics%20and%20Dynamics/8.01.1x.html), [1](https://engineer-e.github.io/Physics-MIT-University/8.01.1x.%20Mechanics%20-%20Kinematics%20and%20Dynamics/outline.html)
 2. &#x2B1C; [8.01.2x Mechanics – Momentum and Energy](https://engineer-e.github.io/Physics-MIT-University/8.01.2x%20Mechanics%20-%20Momentum%20and%20Energy/outline.html)
 3. &#x2B1C; [8.01.3x Mechanics – Rotational Dynamics](https://engineer-e.github.io/Physics-MIT-University/8.01.3x%20Mechanics%20-%20Rotational%20Dynamics/outline.html)
 4. &#x2B1C; [8.01.4x Mechanics – Simple Harmonic Motion](https://engineer-e.github.io/Physics-MIT-University/8.01.4x%20Mechanics%20-%20Simple%20Harmonic%20Motion/outline.html)
